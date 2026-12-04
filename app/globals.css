@@ -1,0 +1,428 @@
+/* ALFA University College — Stitch Design System + Meta Astryx Layer Stack */
+@layer reset, theme, base, astryx-base, astryx-theme, components, utilities;
+
+@import "tailwindcss";
+@import "@astryxdesign/core/reset.css";
+@import "@astryxdesign/core/astryx.css";
+@import "@astryxdesign/theme-neutral/theme.css";
+
+@layer astryx-theme {
+  html,
+  html[data-astryx-theme="neutral"],
+  html [data-astryx-theme="neutral"] {
+    --font-family-body: var(--font-sans);
+    --font-family-heading: var(--font-display);
+    --font-family-code: var(--font-mono);
+    --text-body-size: 1rem;
+    --text-body-leading: 1.5;
+    --color-accent: var(--light-primary);
+    --color-text-primary: var(--text-primary);
+    --color-text-secondary: var(--text-secondary);
+    --color-background-body: var(--bg-page);
+    --color-background-surface: var(--bg-surface);
+    --color-background-card: var(--bg-surface);
+    --color-border: var(--border-subtle);
+    --color-border-emphasized: var(--border-strong);
+  }
+}
+
+/* Preserve inherited parent ink colors (e.g. inverse footer) over Astryx reset :where(p) */
+@layer base {
+  :where(p, h1, h2, h3, h4, h5, h6) {
+    color: inherit;
+  }
+
+  .lucide {
+    stroke-width: 1.5;
+  }
+}
+
+:root {
+  color-scheme: light;
+
+  /* Stitch + Unslop + Emil Kowalski Motion Tokens */
+  --ease-state: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Stitch Editorial Academic Light Palette */
+  --light-primary: #8F0016;
+  --light-on-primary: #FFFFFF;
+  --light-primary-container: #B81124;
+  --light-on-primary-container: #FFE5E3;
+
+  --light-secondary: #5B403E;
+  --light-on-secondary: #FFFFFF;
+  --light-secondary-container: #F5E6E5;
+  --light-on-secondary-container: #3E2C2B;
+
+  --light-tertiary: #00496B;
+  --light-on-tertiary: #FFFFFF;
+  --light-tertiary-container: #E0F2FE;
+  --light-on-tertiary-container: #00344D;
+
+  --light-success: #146C43;
+  --light-success-container: #D1E7DD;
+  --light-on-success-container: #0A3622;
+  --light-warning: #9A6700;
+  --light-warning-container: #FFF3CD;
+  --light-on-warning-container: #664D03;
+  --light-error: #BA1A1A;
+  --light-error-container: #FFDAD6;
+  --light-on-error-container: #93000A;
+
+  --light-background: #FCFAFA;
+  --light-on-background: #1C1919;
+  --light-surface: #FCFAFA;
+  --light-surface-dim: #EFEAE9;
+  --light-surface-bright: #FFFFFF;
+  --light-surface-container-lowest: #FFFFFF;
+  --light-surface-container-low: #F7F3F2;
+  --light-surface-container: #F0EAE9;
+  --light-surface-container-high: #E8E0DF;
+  --light-surface-container-highest: #DFD5D4;
+  --light-on-surface: #1C1919;
+  --light-on-surface-variant: #574E4D;
+  --light-outline: #7D7170;
+  --light-outline-variant: #DED5D4;
+
+  --light-inverse-surface: #2B2525;
+  --light-inverse-on-surface: #FAF5F5;
+  --light-inverse-primary: #FFB3AF;
+
+  /* Semantic Aliases Mapped to Stitch Tokens */
+  --alfa-red: var(--light-primary);
+  --alfa-red-dark: var(--light-primary-container);
+  --alfa-red-ink: var(--light-primary);
+  --alfa-red-soft: var(--light-primary-container);
+  --alfa-badge-bg: var(--light-on-primary-container);
+  --alfa-navy: var(--light-tertiary);
+  --alfa-navy-soft: var(--light-tertiary-container);
+  --alfa-navy-ink: var(--light-on-tertiary-container);
+  --text-on-accent: var(--light-on-primary);
+
+  --bg-page: var(--light-background);
+  --bg-surface: var(--light-surface-container-lowest);
+  --bg-surface-alt: var(--light-surface-container-low);
+  --bg-surface-container: var(--light-surface-container);
+  --bg-ink-section: var(--light-inverse-surface);
+  --bg-ink-elevated: #362E2E;
+  --text-primary: var(--light-on-surface);
+  --text-secondary: var(--light-on-surface-variant);
+  --text-muted: var(--light-on-surface-variant);
+  --text-on-ink: var(--light-inverse-on-surface);
+  --text-on-ink-muted: #DCD3D3;
+
+  --border-subtle: var(--light-outline-variant);
+  --border-strong: var(--light-outline);
+  --scrim-backdrop: rgba(28, 25, 25, 0.48);
+
+  /* Accessible SDG Colours */
+  --sdg-4: #8F0016;
+  --sdg-5: #B81124;
+  --sdg-8: #00496B;
+  --sdg-10: #9E1B52;
+  --sdg-12: #7A540E;
+  --sdg-17: #19486A;
+
+  /* Stitch Typography & Radii */
+  --font-display: "Playfair", Georgia, "Times New Roman", serif;
+  --font-sans: "Alata", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+  --radius-btn: 8px;
+  --radius-card: 12px;
+  --radius-feature: 16px;
+
+  /* Hairline (@lucasmarkes/hairline) Isometric Line Tokens Mapped to ALFA Stitch */
+  --hairline-plate: var(--bg-page);
+  --hairline-hi: var(--light-primary);
+  --hairline-edge: var(--text-primary);
+  --hairline-mid: color-mix(in oklab, var(--text-secondary) 60%, var(--bg-page));
+  --hairline-lo: var(--border-subtle);
+  --hairline-stroke: 0.9;
+}
+
+html,
+body {
+  margin: 0;
+  overflow-x: clip;
+  overscroll-behavior-y: none;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+button,
+a,
+[role="button"],
+summary {
+  touch-action: manipulation;
+}
+
+button,
+[role="button"],
+summary,
+.alfa-btn-primary,
+.alfa-btn-secondary,
+.alfa-press {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--light-primary);
+  outline-offset: 2px;
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+/* Stitch Surface Hierarchy: Crisp white surface on warm alabaster + 1px outline-variant */
+@layer components {
+  .alfa-surface {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    --hairline-plate: var(--bg-surface);
+  }
+
+  .alfa-surface-low {
+    background-color: var(--bg-surface-alt);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    --hairline-plate: var(--bg-surface-alt);
+  }
+
+  .alfa-surface-lg {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-feature);
+    --hairline-plate: var(--bg-surface);
+  }
+
+  .alfa-hl-page {
+    --hairline-plate: var(--bg-page);
+  }
+
+  .alfa-hl-card {
+    --hairline-plate: var(--bg-surface);
+  }
+
+  .alfa-hl-alt {
+    --hairline-plate: var(--bg-surface-alt);
+  }
+
+  .alfa-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    align-self: flex-start;
+    border-radius: 6px;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-surface-alt);
+    padding: 0.25rem 0.625rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1rem;
+    color: var(--light-tertiary);
+  }
+
+  .alfa-kbd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 20px;
+    padding: 0 0.375rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-surface);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: 1;
+    color: var(--text-secondary);
+  }
+
+  .alfa-caption {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    color: var(--text-secondary);
+  }
+
+  .alfa-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--light-primary);
+    color: var(--light-on-primary);
+    border-radius: var(--radius-btn);
+    transition: background-color 120ms ease-out, transform 120ms ease-out;
+  }
+
+  .alfa-btn-primary:active {
+    transform: scale(0.97);
+  }
+
+  .alfa-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-btn);
+    transition: background-color 120ms ease-out, border-color 120ms ease-out, transform 120ms ease-out;
+  }
+
+  .alfa-btn-secondary:active {
+    transform: scale(0.97);
+  }
+
+  .alfa-press {
+    transition: transform 120ms var(--ease-out), background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
+  }
+
+  .alfa-press:active {
+    transform: scale(0.97);
+  }
+
+  .alfa-wrap-anywhere {
+    overflow-wrap: anywhere;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .alfa-btn-primary:hover {
+      background-color: var(--light-primary-container);
+    }
+    .alfa-btn-secondary:hover {
+      background-color: var(--bg-surface-alt);
+      border-color: var(--border-strong);
+    }
+    .alfa-card-hover {
+      transition: border-color 120ms ease-out, transform 220ms var(--ease-state);
+    }
+    .alfa-card-hover:hover {
+      border-color: var(--light-primary);
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.alfa-dropdown-panel {
+  transform-origin: top left;
+  opacity: 1;
+  transform: scale(1) translateY(0);
+  transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+    transform: scale(0.96) translateY(-4px);
+  }
+}
+
+.mobile-drawer-enter {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 260ms var(--ease-drawer), transform 260ms var(--ease-drawer);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+.alfa-sheet-backdrop {
+  opacity: 1;
+  transition: opacity 220ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.alfa-sheet-panel {
+  transform: translateY(0);
+  transition: transform 260ms var(--ease-drawer);
+
+  @starting-style {
+    transform: translateY(100%);
+  }
+}
+
+/* Safe bottom padding on mobile for 4-item Stitch mobile quick bar */
+.pb-mobile-dock {
+  padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 768px) {
+  .pb-mobile-dock {
+    padding-bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+
+  .alfa-dropdown-panel,
+  .mobile-drawer-enter,
+  .alfa-sheet-panel,
+  .alfa-sheet-backdrop,
+  .alfa-btn-primary,
+  .alfa-btn-secondary,
+  .alfa-press,
+  .alfa-card-hover,
+  .alfa-kpi-reveal {
+    transition-property: background-color, border-color, color, opacity !important;
+    transition-duration: 150ms !important;
+    transform: none !important;
+  }
+}

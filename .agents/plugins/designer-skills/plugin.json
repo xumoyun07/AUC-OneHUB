@@ -1,0 +1,19 @@
+{
+  "name": "designer-skills",
+  "displayName": "Designer Skills (ALFA Adapted)",
+  "description": "Progressively-disclosed design practice suite (111 skills and 34 commands across 9 domains) adapted for ALFA University College's Stitch design system, Astryx tokens, Hairline illustrations, Unslop craft rules, and bilingual EN/BM architecture.",
+  "version": "2.0.0",
+  "author": {
+    "name": "MC Dean",
+    "url": "https://marieclairedean.substack.com/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Owl-Listener/designer-skills"
+  },
+  "suggestedPrompts": [
+    "Run a visual and UX critique on ProgrammesFinderView against ALFA Stitch tokens",
+    "Audit ApplyNowView form friction and validation states for mobile and desktop",
+    "Review ALFA spacing, typography scale, and nested radii consistency across AdmissionsViews"
+  ]
+}

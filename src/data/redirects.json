@@ -1,0 +1,758 @@
+[
+  {
+    "source": "/home",
+    "destination": "/"
+  },
+  {
+    "source": "/welcome-message-by-chairman",
+    "destination": "/leadership-governance#chairman"
+  },
+  {
+    "source": "/welcome-message-by-managing-director",
+    "destination": "/leadership-governance#managing-director"
+  },
+  {
+    "source": "/welcome-message-by-vice-chancellor",
+    "destination": "/leadership-governance#vice-chancellor"
+  },
+  {
+    "source": "/malaysian-students",
+    "destination": "/admissions/malaysian-students"
+  },
+  {
+    "source": "/international-students",
+    "destination": "/admissions/international-students"
+  },
+  {
+    "source": "/financial-assistance",
+    "destination": "/admissions/financial-assistance"
+  },
+  {
+    "source": "/payment-methods",
+    "destination": "/admissions/payment-methods"
+  },
+  {
+    "source": "/course",
+    "destination": "/programmes"
+  },
+  {
+    "source": "/sample-page",
+    "destination": "/"
+  },
+  {
+    "source": "/single-post",
+    "destination": "/news"
+  },
+  {
+    "source": "/404-page",
+    "destination": "/404"
+  },
+  {
+    "source": "/goal-1-no-poverty",
+    "destination": "/sustainable-development-goals/goal-1-no-poverty"
+  },
+  {
+    "source": "/goal-4-quality-education",
+    "destination": "/sustainable-development-goals/goal-4-quality-education"
+  },
+  {
+    "source": "/goal-5-gender-equality",
+    "destination": "/sustainable-development-goals/goal-5-gender-equality"
+  },
+  {
+    "source": "/goal-17-partnerships-for-the-goals",
+    "destination": "/sustainable-development-goals/goal-17-partnerships-for-the-goals"
+  },
+  {
+    "source": "/bachelor-in-artificial-intelligience",
+    "destination": "/programmes/bachelor-in-artificial-intelligence"
+  },
+  {
+    "source": "/school-of-visual-communication",
+    "destination": "/schools/school-of-visual-communication"
+  },
+  {
+    "source": "/school-of-business-management-technology-accounting",
+    "destination": "/schools/school-of-business-management-technology-accounting"
+  },
+  {
+    "source": "/school-of-information-technology",
+    "destination": "/schools/school-of-information-technology"
+  },
+  {
+    "source": "/school-of-built-environment",
+    "destination": "/schools/school-of-built-environment"
+  },
+  {
+    "source": "/school-of-healthcare",
+    "destination": "/schools/school-of-healthcare"
+  },
+  {
+    "source": "/school-of-hospitality-tourism-management",
+    "destination": "/schools/school-of-hospitality-tourism-management"
+  },
+  {
+    "source": "/school-of-education-language-general-studies",
+    "destination": "/schools/school-of-education-language-general-studies"
+  },
+  {
+    "source": "/school-of-engineering",
+    "destination": "/schools/school-of-engineering"
+  },
+  {
+    "source": "/master-of-music-by-research",
+    "destination": "/programmes/master-of-music-by-research"
+  },
+  {
+    "source": "/bachelor-in-artificial-intelligience",
+    "destination": "/programmes/bachelor-in-artificial-intelligence"
+  },
+  {
+    "source": "/programmes/bachelor-in-artificial-intelligience",
+    "destination": "/programmes/bachelor-in-artificial-intelligence"
+  },
+  {
+    "source": "/bachelor-of-accounting-and-finance",
+    "destination": "/programmes/bachelor-of-accounting-and-finance"
+  },
+  {
+    "source": "/foundation-in-information-and-technology",
+    "destination": "/programmes/foundation-in-information-and-technology"
+  },
+  {
+    "source": "/diploma-in-pharmacy",
+    "destination": "/programmes/diploma-in-pharmacy"
+  },
+  {
+    "source": "/diploma-pelancongan-haji-dan-umrah-work-based-learning",
+    "destination": "/programmes/diploma-pelancongan-haji-dan-umrah-work-based-learning"
+  },
+  {
+    "source": "/diploma-in-healthcare-management",
+    "destination": "/programmes/diploma-in-healthcare-management"
+  },
+  {
+    "source": "/diploma-in-hotel-management-work-based-learning",
+    "destination": "/programmes/diploma-in-hotel-management-work-based-learning"
+  },
+  {
+    "source": "/diploma-in-retail-management-work-based-learning",
+    "destination": "/programmes/diploma-in-retail-management-work-based-learning"
+  },
+  {
+    "source": "/diploma-in-law-enforcement-management",
+    "destination": "/programmes/diploma-in-law-enforcement-management"
+  },
+  {
+    "source": "/diploma-in-e-business",
+    "destination": "/programmes/diploma-in-e-business"
+  },
+  {
+    "source": "/diploma-in-information-technology",
+    "destination": "/programmes/diploma-in-information-technology"
+  },
+  {
+    "source": "/diploma-in-tourism-management",
+    "destination": "/programmes/diploma-in-tourism-management"
+  },
+  {
+    "source": "/diploma-in-accountancy",
+    "destination": "/programmes/diploma-in-accountancy"
+  },
+  {
+    "source": "/diploma-in-multimedia-design",
+    "destination": "/programmes/diploma-in-multimedia-design"
+  },
+  {
+    "source": "/diploma-in-graphic-design",
+    "destination": "/programmes/diploma-in-graphic-design"
+  },
+  {
+    "source": "/diploma-in-event-management",
+    "destination": "/programmes/diploma-in-event-management"
+  },
+  {
+    "source": "/diploma-in-culinary-arts",
+    "destination": "/programmes/diploma-in-culinary-arts"
+  },
+  {
+    "source": "/diploma-in-business-administration",
+    "destination": "/programmes/diploma-in-business-administration"
+  },
+  {
+    "source": "/diploma-in-interior-architecture",
+    "destination": "/programmes/diploma-in-interior-architecture"
+  },
+  {
+    "source": "/diploma-in-early-childhood-education",
+    "destination": "/programmes/diploma-in-early-childhood-education"
+  },
+  {
+    "source": "/diploma-in-early-childhood-education-odl",
+    "destination": "/programmes/diploma-in-early-childhood-education-odl"
+  },
+  {
+    "source": "/diploma-in-architecture",
+    "destination": "/programmes/diploma-in-architecture"
+  },
+  {
+    "source": "/diploma-in-teaching-of-english-as-a-second-language-tesl",
+    "destination": "/programmes/diploma-in-teaching-of-english-as-a-second-language-tesl"
+  },
+  {
+    "source": "/master-in-supply-chain-management",
+    "destination": "/programmes/master-in-supply-chain-management"
+  },
+  {
+    "source": "/master-of-philosophy-in-engineering-by-research",
+    "destination": "/programmes/master-of-philosophy-in-engineering-by-research"
+  },
+  {
+    "source": "/master-of-business-administration-mba-open-distance-learning-odl",
+    "destination": "/programmes/master-of-business-administration-mba-open-distance-learning-odl"
+  },
+  {
+    "source": "/master-of-project-management-part-time",
+    "destination": "/programmes/master-of-project-management-part-time"
+  },
+  {
+    "source": "/master-of-project-management",
+    "destination": "/programmes/master-of-project-management"
+  },
+  {
+    "source": "/master-of-business-administration-in-oil-and-gas-management",
+    "destination": "/programmes/master-of-business-administration-in-oil-and-gas-management"
+  },
+  {
+    "source": "/master-of-arts-and-design-by-research",
+    "destination": "/programmes/master-of-arts-and-design-by-research"
+  },
+  {
+    "source": "/master-in-information-technology-mit",
+    "destination": "/programmes/master-in-information-technology-mit"
+  },
+  {
+    "source": "/master-of-education-in-tesl-by-research",
+    "destination": "/programmes/master-of-education-in-tesl-by-research"
+  },
+  {
+    "source": "/master-of-science-in-management-by-research",
+    "destination": "/programmes/master-of-science-in-management-by-research"
+  },
+  {
+    "source": "/master-of-early-childhood-education-by-research",
+    "destination": "/programmes/master-of-early-childhood-education-by-research"
+  },
+  {
+    "source": "/master-of-business-administration-international-business",
+    "destination": "/programmes/master-of-business-administration-international-business"
+  },
+  {
+    "source": "/master-of-business-administration-mba",
+    "destination": "/programmes/master-of-business-administration-mba"
+  },
+  {
+    "source": "/doctor-of-philosophy-in-performing-arts",
+    "destination": "/programmes/doctor-of-philosophy-in-performing-arts"
+  },
+  {
+    "source": "/doctor-of-philosophy-phd-in-information-technology",
+    "destination": "/programmes/doctor-of-philosophy-phd-in-information-technology"
+  },
+  {
+    "source": "/doctor-of-philosophy-phd-in-social-sciences",
+    "destination": "/programmes/doctor-of-philosophy-phd-in-social-sciences"
+  },
+  {
+    "source": "/doctor-phd-in-business-administration",
+    "destination": "/programmes/doctor-phd-in-business-administration"
+  },
+  {
+    "source": "/doctor-of-philosophy-phd-in-management",
+    "destination": "/programmes/doctor-of-philosophy-phd-in-management"
+  },
+  {
+    "source": "/doctor-of-philosophy-phd-in-education",
+    "destination": "/programmes/doctor-of-philosophy-phd-in-education"
+  },
+  {
+    "source": "/pembuatan-pastri-roti",
+    "destination": "/programmes/pembuatan-pastri-roti"
+  },
+  {
+    "source": "/seni-kulinari-2",
+    "destination": "/programmes/seni-kulinari-2"
+  },
+  {
+    "source": "/sistem-pengurusan-maklumat",
+    "destination": "/programmes/sistem-pengurusan-maklumat"
+  },
+  {
+    "source": "/pembuatan-roti",
+    "destination": "/programmes/pembuatan-roti"
+  },
+  {
+    "source": "/seni-kulinari",
+    "destination": "/programmes/seni-kulinari"
+  },
+  {
+    "source": "/diploma-kemahiran-malaysia-dkm-tahap-4",
+    "destination": "/programmes/diploma-kemahiran-malaysia-dkm-tahap-4"
+  },
+  {
+    "source": "/sijil-kemahiran-malaysia-skm-tahap-2",
+    "destination": "/programmes/sijil-kemahiran-malaysia-skm-tahap-2"
+  },
+  {
+    "source": "/bachelor-of-law-enforcement",
+    "destination": "/programmes/bachelor-of-law-enforcement"
+  },
+  {
+    "source": "/bachelor-of-computer-science-cyber-security-and-networks",
+    "destination": "/programmes/bachelor-of-computer-science-cyber-security-and-networks"
+  },
+  {
+    "source": "/bachelor-of-science-honours-in-architecture",
+    "destination": "/programmes/bachelor-of-science-honours-in-architecture"
+  },
+  {
+    "source": "/bachelor-of-early-childhood-education-honours",
+    "destination": "/programmes/bachelor-of-early-childhood-education-honours"
+  },
+  {
+    "source": "/bachelor-of-science-honours-in-hospitality-management",
+    "destination": "/programmes/bachelor-of-science-honours-in-hospitality-management"
+  },
+  {
+    "source": "/bachelor-of-information-technology-honours",
+    "destination": "/programmes/bachelor-of-information-technology-honours"
+  },
+  {
+    "source": "/bachelor-of-human-resource-management-honours",
+    "destination": "/programmes/bachelor-of-human-resource-management-honours"
+  },
+  {
+    "source": "/bachelor-of-e-business-honours",
+    "destination": "/programmes/bachelor-of-e-business-honours"
+  },
+  {
+    "source": "/bachelor-of-arts-honours-in-graphic-design",
+    "destination": "/programmes/bachelor-of-arts-honours-in-graphic-design"
+  },
+  {
+    "source": "/bachelor-of-arts-honours-in-creative-multimedia",
+    "destination": "/programmes/bachelor-of-arts-honours-in-creative-multimedia"
+  },
+  {
+    "source": "/bachelor-of-arts-honours-in-business-administration-bba-odl",
+    "destination": "/programmes/bachelor-of-arts-honours-in-business-administration-bba-odl"
+  },
+  {
+    "source": "/foundation-in-business",
+    "destination": "/programmes/foundation-in-business"
+  },
+  {
+    "source": "/foundation-in-arts-and-design",
+    "destination": "/programmes/foundation-in-arts-and-design"
+  },
+  {
+    "source": "/bachelor-of-arts-honours-in-business-administration-bba",
+    "destination": "/programmes/bachelor-of-arts-honours-in-business-administration-bba"
+  },
+  {
+    "source": "/integrating-sdg-education-into-every-academic-discipline-through-inclusive-curricula-experiential-learning-research-innovation-and-community-engagement",
+    "destination": "/news/integrating-sdg-education-into-every-academic-discipline-through-inclusive-curricula-experiential-learning-research-innovation-and-community-engagement"
+  },
+  {
+    "source": "/strengthening-sustainability-knowledge-awareness-and-practical-competencies-through-student-assessment-academic-evaluation-and-evidence-based-educational-improvement",
+    "destination": "/news/strengthening-sustainability-knowledge-awareness-and-practical-competencies-through-student-assessment-academic-evaluation-and-evidence-based-educational-improvement"
+  },
+  {
+    "source": "/advancing-inclusion-through-accessible-education-financial-support-equal-opportunity-and-community-empowerment",
+    "destination": "/news/advancing-inclusion-through-accessible-education-financial-support-equal-opportunity-and-community-empowerment"
+  },
+  {
+    "source": "/strengthening-technological-education-applied-research-digital-innovation-and-industry-collaboration",
+    "destination": "/news/strengthening-technological-education-applied-research-digital-innovation-and-industry-collaboration"
+  },
+  {
+    "source": "/expanding-educational-opportunities-empowering-disadvantaged-communities-and-creating-pathways-to-sustainable-livelihoods",
+    "destination": "/news/expanding-educational-opportunities-empowering-disadvantaged-communities-and-creating-pathways-to-sustainable-livelihoods"
+  },
+  {
+    "source": "/collaborating-for-a-sustainable-future-alfa-university-colleges-progress-on-sdg-17-partnerships-for-the-goals",
+    "destination": "/news/collaborating-for-a-sustainable-future-alfa-university-colleges-progress-on-sdg-17-partnerships-for-the-goals"
+  },
+  {
+    "source": "/advancing-food-security-and-nutrition-alfa-university-colleges-progress-on-sdg-2-zero-hunger",
+    "destination": "/news/advancing-food-security-and-nutrition-alfa-university-colleges-progress-on-sdg-2-zero-hunger"
+  },
+  {
+    "source": "/building-a-fair-and-peaceful-society-alfa-university-colleges-progress-on-sdg-16-peace-justice-and-strong-institutions",
+    "destination": "/news/building-a-fair-and-peaceful-society-alfa-university-colleges-progress-on-sdg-16-peace-justice-and-strong-institutions"
+  },
+  {
+    "source": "/preserving-nature-for-future-generations-alfa-university-colleges-progress-on-sdg-15-life-on-land",
+    "destination": "/news/preserving-nature-for-future-generations-alfa-university-colleges-progress-on-sdg-15-life-on-land"
+  },
+  {
+    "source": "/protecting-our-blue-planet-alfa-university-colleges-progress-on-sdg-14-life-below-water",
+    "destination": "/news/protecting-our-blue-planet-alfa-university-colleges-progress-on-sdg-14-life-below-water"
+  },
+  {
+    "source": "/taking-action-for-a-sustainable-planet-alfa-university-colleges-progress-on-sdg-13-climate-action",
+    "destination": "/news/taking-action-for-a-sustainable-planet-alfa-university-colleges-progress-on-sdg-13-climate-action"
+  },
+  {
+    "source": "/promoting-sustainability-through-action-alfa-university-colleges-progress-on-sdg-12-responsible-consumption-and-production",
+    "destination": "/news/promoting-sustainability-through-action-alfa-university-colleges-progress-on-sdg-12-responsible-consumption-and-production"
+  },
+  {
+    "source": "/building-resilient-and-sustainable-communities-alfa-university-colleges-progress-on-sdg-11-sustainable-cities-and-communities",
+    "destination": "/news/building-resilient-and-sustainable-communities-alfa-university-colleges-progress-on-sdg-11-sustainable-cities-and-communities"
+  },
+  {
+    "source": "/promoting-inclusion-and-equal-opportunity-alfa-university-colleges-progress-on-sdg-10-reduced-inequalities",
+    "destination": "/news/promoting-inclusion-and-equal-opportunity-alfa-university-colleges-progress-on-sdg-10-reduced-inequalities"
+  },
+  {
+    "source": "/empowering-growth-and-opportunity-alfa-university-colleges-progress-on-sdg-8-decent-work-and-economic-growth",
+    "destination": "/news/empowering-growth-and-opportunity-alfa-university-colleges-progress-on-sdg-8-decent-work-and-economic-growth"
+  },
+  {
+    "source": "/powering-a-sustainable-future-alfa-university-colleges-progress-on-sdg-7-affordable-and-clean-energy",
+    "destination": "/news/powering-a-sustainable-future-alfa-university-colleges-progress-on-sdg-7-affordable-and-clean-energy"
+  },
+  {
+    "source": "/ensuring-clean-water-and-sustainable-sanitation-alfa-university-colleges-progress-on-sdg-6-clean-water-and-sanitation",
+    "destination": "/news/ensuring-clean-water-and-sustainable-sanitation-alfa-university-colleges-progress-on-sdg-6-clean-water-and-sanitation"
+  },
+  {
+    "source": "/championing-equality-and-empowerment-alfa-university-colleges-progress-on-sdg-5-gender-equality",
+    "destination": "/news/championing-equality-and-empowerment-alfa-university-colleges-progress-on-sdg-5-gender-equality"
+  },
+  {
+    "source": "/empowering-minds-through-learning-alfa-university-colleges-progress-on-sdg-4-quality-education",
+    "destination": "/news/empowering-minds-through-learning-alfa-university-colleges-progress-on-sdg-4-quality-education"
+  },
+  {
+    "source": "/promoting-health-and-well-being-for-all-alfa-university-colleges-progress-on-sdg-3-good-health-and-well-being",
+    "destination": "/news/promoting-health-and-well-being-for-all-alfa-university-colleges-progress-on-sdg-3-good-health-and-well-being"
+  },
+  {
+    "source": "/embracing-ai-as-a-tool-that-empowers-students-insights-from-the-china-international-big-data-industry-expo-2026",
+    "destination": "/news/embracing-ai-as-a-tool-that-empowers-students-insights-from-the-china-international-big-data-industry-expo-2026"
+  },
+  {
+    "source": "/strengthening-ties-with-uzbekistan-embassy-delegation-visits-alfa-university-college",
+    "destination": "/news/strengthening-ties-with-uzbekistan-embassy-delegation-visits-alfa-university-college"
+  },
+  {
+    "source": "/where-can-a-master-in-oil-and-gas-take-your-career",
+    "destination": "/news/where-can-a-master-in-oil-and-gas-take-your-career"
+  },
+  {
+    "source": "/from-engineer-to-energy-leader-is-a-master-in-oil-and-gas-your-next-move",
+    "destination": "/news/from-engineer-to-energy-leader-is-a-master-in-oil-and-gas-your-next-move"
+  },
+  {
+    "source": "/can-you-really-build-a-career-out-of-good-taste-study-interior-design-at-alfa-university-college",
+    "destination": "/news/can-you-really-build-a-career-out-of-good-taste-study-interior-design-at-alfa-university-college"
+  },
+  {
+    "source": "/accounting-finance-at-alfa-university-college-more-than-just-numbers",
+    "destination": "/news/accounting-finance-at-alfa-university-college-more-than-just-numbers"
+  },
+  {
+    "source": "/can-you-build-a-successful-creative-career-alfa-university-college-offers-up-to-100-scholarships-for-central-asian-students",
+    "destination": "/news/can-you-build-a-successful-creative-career-alfa-university-college-offers-up-to-100-scholarships-for-central-asian-students"
+  },
+  {
+    "source": "/a-warm-welcome-to-our-new-students-from-central-asia-for-the-2026-orientation",
+    "destination": "/news/a-warm-welcome-to-our-new-students-from-central-asia-for-the-2026-orientation"
+  },
+  {
+    "source": "/welcoming-academic-excellence-ybhg-professor-dr-adenan-ayob-joins-alfa-university-college",
+    "destination": "/news/welcoming-academic-excellence-ybhg-professor-dr-adenan-ayob-joins-alfa-university-college"
+  },
+  {
+    "source": "/shaping-tomorrows-industry-pioneers-marketing-students-dive-into-ai-leadership-at-utm",
+    "destination": "/news/shaping-tomorrows-industry-pioneers-marketing-students-dive-into-ai-leadership-at-utm"
+  },
+  {
+    "source": "/alfa-university-college-celebrates-the-conferment-of-professor-of-practice-to-professor-senator-dato-dr-azhar-bin-ahmad",
+    "destination": "/news/alfa-university-college-celebrates-the-conferment-of-professor-of-practice-to-professor-senator-dato-dr-azhar-bin-ahmad"
+  },
+  {
+    "source": "/real-learning-happens-outside-the-lecture-hall-how-a-day-at-paws-changed-everything",
+    "destination": "/news/real-learning-happens-outside-the-lecture-hall-how-a-day-at-paws-changed-everything"
+  },
+  {
+    "source": "/alfa-university-college-participates-in-the-3rd-international-summit-of-religious-leaders-2026",
+    "destination": "/news/alfa-university-college-participates-in-the-3rd-international-summit-of-religious-leaders-2026"
+  },
+  {
+    "source": "/why-malaysia-is-one-of-the-best-study-destinations-for-international-students",
+    "destination": "/news/why-malaysia-is-one-of-the-best-study-destinations-for-international-students"
+  },
+  {
+    "source": "/step-by-step-guide-how-international-students-can-apply-to-alfa-university-college-in-malaysia",
+    "destination": "/news/step-by-step-guide-how-international-students-can-apply-to-alfa-university-college-in-malaysia"
+  },
+  {
+    "source": "/a-new-chapter-begins-alfa-university-college-and-universitas-muslim-indonesia-forge-a-global-partnership",
+    "destination": "/news/a-new-chapter-begins-alfa-university-college-and-universitas-muslim-indonesia-forge-a-global-partnership"
+  },
+  {
+    "source": "/mapping-the-future-how-a-new-global-alliance-is-redefining-architecture-and-engineering-education",
+    "destination": "/news/mapping-the-future-how-a-new-global-alliance-is-redefining-architecture-and-engineering-education"
+  },
+  {
+    "source": "/stop-choosing-between-art-and-a-paycheck-why-creative-multimedia-is-your-future",
+    "destination": "/news/stop-choosing-between-art-and-a-paycheck-why-creative-multimedia-is-your-future"
+  },
+  {
+    "source": "/the-complete-university-application-guide-in-malaysia-from-spm-to-postgraduate-studies",
+    "destination": "/news/the-complete-university-application-guide-in-malaysia-from-spm-to-postgraduate-studies"
+  },
+  {
+    "source": "/lecturer-at-the-faculty-of-communication-sciences-fikom-universitas-esa-unggul-and-professor-at-alfa-university-college-malaysia",
+    "destination": "/news/lecturer-at-the-faculty-of-communication-sciences-fikom-universitas-esa-unggul-and-professor-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/partnering-for-change-alfa-university-colleges-collaboration-with-ngos-to-advance-the-sdgs",
+    "destination": "/news/partnering-for-change-alfa-university-colleges-collaboration-with-ngos-to-advance-the-sdgs"
+  },
+  {
+    "source": "/advancing-global-sdg-solutions-alfa-university-colleges-international-collaboration-on-best-practices",
+    "destination": "/news/advancing-global-sdg-solutions-alfa-university-colleges-international-collaboration-on-best-practices"
+  },
+  {
+    "source": "/global-partnerships-for-sustainable-progress-alfa-university-colleges-role-in-sdg-data-collaboration",
+    "destination": "/news/global-partnerships-for-sustainable-progress-alfa-university-colleges-role-in-sdg-data-collaboration"
+  },
+  {
+    "source": "/driving-collaboration-for-a-better-world-alfa-university-colleges-role-in-cross-sectoral-sdg-dialogue",
+    "destination": "/news/driving-collaboration-for-a-better-world-alfa-university-colleges-role-in-cross-sectoral-sdg-dialogue"
+  },
+  {
+    "source": "/shaping-a-sustainable-future-alfa-university-colleges-role-in-sdg-policy-development",
+    "destination": "/news/shaping-a-sustainable-future-alfa-university-colleges-role-in-sdg-policy-development"
+  },
+  {
+    "source": "/learning-for-a-sustainable-world-alfa-university-colleges-dedicated-courses-on-sustainability-and-the-sdgs",
+    "destination": "/news/learning-for-a-sustainable-world-alfa-university-colleges-dedicated-courses-on-sustainability-and-the-sdgs"
+  },
+  {
+    "source": "/educating-for-a-sustainable-future-alfa-university-colleges-commitment-to-sdg-focused-learning",
+    "destination": "/news/educating-for-a-sustainable-future-alfa-university-colleges-commitment-to-sdg-focused-learning"
+  },
+  {
+    "source": "/extending-learning-beyond-campus-alfa-university-colleges-sdg-educational-outreach-to-the-wider-community",
+    "destination": "/news/extending-learning-beyond-campus-alfa-university-colleges-sdg-educational-outreach-to-the-wider-community"
+  },
+  {
+    "source": "/on-campus-jobs-to-support-students-from-low-income-backgrounds-while-on-campus",
+    "destination": "/news/on-campus-jobs-to-support-students-from-low-income-backgrounds-while-on-campus"
+  },
+  {
+    "source": "/support-schemes-for-students-from-low-and-lower-middle-income-countries-studying-at-alfa-university-college",
+    "destination": "/news/support-schemes-for-students-from-low-and-lower-middle-income-countries-studying-at-alfa-university-college"
+  },
+  {
+    "source": "/empowering-communities-through-sustainable-business-development-at-alfa-university-college",
+    "destination": "/news/empowering-communities-through-sustainable-business-development-at-alfa-university-college"
+  },
+  {
+    "source": "/supporting-sustainable-business-startups-through-financial-assistance-at-alfa-university-college",
+    "destination": "/news/supporting-sustainable-business-startups-through-financial-assistance-at-alfa-university-college"
+  },
+  {
+    "source": "/expanding-access-to-basic-services-through-training-and-programmes-at-alfa-university-college",
+    "destination": "/news/expanding-access-to-basic-services-through-training-and-programmes-at-alfa-university-college"
+  },
+  {
+    "source": "/alfa-university-colleges-commitment-to-policy-work-on-poverty-alleviation",
+    "destination": "/news/alfa-university-colleges-commitment-to-policy-work-on-poverty-alleviation"
+  },
+  {
+    "source": "/commitment-to-inclusive-lifelong-learning-for-all",
+    "destination": "/news/commitment-to-inclusive-lifelong-learning-for-all"
+  },
+  {
+    "source": "/empowering-communities-through-skills-vocational-and-executive-education-programmes-at-alfa-university-college",
+    "destination": "/news/empowering-communities-through-skills-vocational-and-executive-education-programmes-at-alfa-university-college"
+  },
+  {
+    "source": "/promoting-lifelong-learning-public-lectures-and-community-educational-events-at-alfa-university-college",
+    "destination": "/news/promoting-lifelong-learning-public-lectures-and-community-educational-events-at-alfa-university-college"
+  },
+  {
+    "source": "/expanding-access-to-knowledge-alfa-university-colleges-commitment-to-educational-resources-for-the-wider-community",
+    "destination": "/news/expanding-access-to-knowledge-alfa-university-colleges-commitment-to-educational-resources-for-the-wider-community"
+  },
+  {
+    "source": "/supporting-shared-parenthood-alfa-university-colleges-paternity-policy-promoting-womens-participation",
+    "destination": "/news/supporting-shared-parenthood-alfa-university-colleges-paternity-policy-promoting-womens-participation"
+  },
+  {
+    "source": "/protecting-integrity-and-fairness-alfa-university-colleges-policy-on-safeguarding-individuals-who-report-discrimination",
+    "destination": "/news/protecting-integrity-and-fairness-alfa-university-colleges-policy-on-safeguarding-individuals-who-report-discrimination"
+  },
+  {
+    "source": "/advancing-gender-equality-in-education-tracking-and-supporting-womens-graduation-success-at-alfa-university-college-malaysia",
+    "destination": "/news/advancing-gender-equality-in-education-tracking-and-supporting-womens-graduation-success-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/empowering-women-through-mentorship-alfa-university-colleges-womens-mentoring-scheme",
+    "destination": "/news/empowering-women-through-mentorship-alfa-university-colleges-womens-mentoring-scheme"
+  },
+  {
+    "source": "/caring-for-our-community-childcare-facilities-for-staff-and-faculty-at-alfa-university-college-malaysia-2",
+    "destination": "/news/caring-for-our-community-childcare-facilities-for-staff-and-faculty-at-alfa-university-college-malaysia-2"
+  },
+  {
+    "source": "/supporting-student-mothers-accessible-childcare-facilities-at-alfa-university-college-malaysia",
+    "destination": "/news/supporting-student-mothers-accessible-childcare-facilities-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/jawatan-kosong-pemasangan-penyelenggaraan",
+    "destination": "/news/jawatan-kosong-pemasangan-penyelenggaraan"
+  },
+  {
+    "source": "/jawatan-kosong-pengasuhan-dan-pendidikan-awal-kanak-kanak",
+    "destination": "/news/jawatan-kosong-pengasuhan-dan-pendidikan-awal-kanak-kanak"
+  },
+  {
+    "source": "/supporting-womens-participation-through-maternity-friendly-policies-at-alfa-university-college-malaysia",
+    "destination": "/news/supporting-womens-participation-through-maternity-friendly-policies-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/fostering-inclusion-and-respect-alfa-university-colleges-policy-of-non-discrimination-for-transgender-people",
+    "destination": "/news/fostering-inclusion-and-respect-alfa-university-colleges-policy-of-non-discrimination-for-transgender-people"
+  },
+  {
+    "source": "/promoting-equality-and-respect-alfa-university-colleges-policy-of-non-discrimination-against-women",
+    "destination": "/news/promoting-equality-and-respect-alfa-university-colleges-policy-of-non-discrimination-against-women"
+  },
+  {
+    "source": "/encouraging-women-in-underrepresented-fields-building-an-inclusive-future-at-alfa-university-college-malaysia",
+    "destination": "/news/encouraging-women-in-underrepresented-fields-building-an-inclusive-future-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/empowering-women-through-opportunity-access-schemes-and-support-at-alfa-university-college-malaysia",
+    "destination": "/news/empowering-women-through-opportunity-access-schemes-and-support-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/championing-gender-equality-alfa-university-colleges-policy-on-womens-applications-acceptance-and-participation",
+    "destination": "/news/championing-gender-equality-alfa-university-colleges-policy-on-womens-applications-acceptance-and-participation"
+  },
+  {
+    "source": "/empowering-women-through-education-tracking-and-advancing-womens-application-and-acceptance-rates-at-alfa-university-college-malaysia",
+    "destination": "/news/empowering-women-through-education-tracking-and-advancing-womens-application-and-acceptance-rates-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/comprehensive-student-support-at-alfa-university-college-empowering-students-from-the-poorest-families",
+    "destination": "/news/comprehensive-student-support-at-alfa-university-college-empowering-students-from-the-poorest-families"
+  },
+  {
+    "source": "/supporting-student-success-graduation-and-completion-targets-at-alfa-university-college",
+    "destination": "/news/supporting-student-success-graduation-and-completion-targets-at-alfa-university-college"
+  },
+  {
+    "source": "/initiatives-to-support-and-admit-students-from-low-income-backgrounds",
+    "destination": "/news/initiatives-to-support-and-admit-students-from-low-income-backgrounds"
+  },
+  {
+    "source": "/operations-vacancies",
+    "destination": "/news/operations-vacancies"
+  },
+  {
+    "source": "/junior-accounts-executive",
+    "destination": "/news/junior-accounts-executive"
+  },
+  {
+    "source": "/lecturer-in-management-2",
+    "destination": "/news/lecturer-in-management-2"
+  },
+  {
+    "source": "/international-civilizational-communication-centre-iccc-organizes-academic-seminar-on-world-arabic-language-day",
+    "destination": "/news/international-civilizational-communication-centre-iccc-organizes-academic-seminar-on-world-arabic-language-day"
+  },
+  {
+    "source": "/caring-for-our-community-childcare-facilities-for-staff-and-faculty-at-alfa-university-college-malaysia",
+    "destination": "/news/caring-for-our-community-childcare-facilities-for-staff-and-faculty-at-alfa-university-college-malaysia"
+  },
+  {
+    "source": "/bringing-education-beyond-the-campus-alfa-university-colleges-community-outreach-initiatives",
+    "destination": "/news/bringing-education-beyond-the-campus-alfa-university-colleges-community-outreach-initiatives"
+  },
+  {
+    "source": "/joint-academic-conference-between-alfa-university-and-al-dalnaj-university",
+    "destination": "/news/joint-academic-conference-between-alfa-university-and-al-dalnaj-university"
+  },
+  {
+    "source": "/visit-of-the-chairman-university-of-dhalanj-council",
+    "destination": "/news/visit-of-the-chairman-university-of-dhalanj-council"
+  },
+  {
+    "source": "/mou-signing-auc-and-udinus",
+    "destination": "/news/mou-signing-auc-and-udinus"
+  },
+  {
+    "source": "/alfa-university-college-strengthens-global-ties-with-tishk-international-university",
+    "destination": "/news/alfa-university-college-strengthens-global-ties-with-tishk-international-university"
+  },
+  {
+    "source": "/educational-career-talk-forensic-investigation-and-crime-scene-by-asp-muzlifah-sahril-law-enforcement",
+    "destination": "/news/educational-career-talk-forensic-investigation-and-crime-scene-by-asp-muzlifah-sahril-law-enforcement"
+  },
+  {
+    "source": "/auc-takes-center-stage-at-xiamen-university-sepang",
+    "destination": "/news/auc-takes-center-stage-at-xiamen-university-sepang"
+  },
+  {
+    "source": "/alfa-university-college-joins-amanahraya-reit-as-long-term-tenant",
+    "destination": "/news/alfa-university-college-joins-amanahraya-reit-as-long-term-tenant"
+  },
+  {
+    "source": "/visit-of-the-chairman-university-of-dhalanj-council-2",
+    "destination": "/news/visit-of-the-chairman-university-of-dhalanj-council-2"
+  },
+  {
+    "source": "/%e9%98%bf%e5%b0%94%e6%b3%95%e5%a4%a7%e5%ad%a6%e5%ad%a6%e9%99%a2-alfa-at-baidu-news",
+    "destination": "/news/%e9%98%bf%e5%b0%94%e6%b3%95%e5%a4%a7%e5%ad%a6%e5%ad%a6%e9%99%a2-alfa-at-baidu-news"
+  },
+  {
+    "source": "/november-student-intake-session-at-perak",
+    "destination": "/news/november-student-intake-session-at-perak"
+  },
+  {
+    "source": "/congratulations-mr-shahril-arsat-for-appointment-as-industrial-advisor-for-auc-school-of-sport-sciences",
+    "destination": "/news/congratulations-mr-shahril-arsat-for-appointment-as-industrial-advisor-for-auc-school-of-sport-sciences"
+  },
+  {
+    "source": "/jelajah-pendidikan-zon-utara",
+    "destination": "/news/jelajah-pendidikan-zon-utara"
+  },
+  {
+    "source": "/istiadat-konvokesyen-khas-2022",
+    "destination": "/news/istiadat-konvokesyen-khas-2022"
+  },
+  {
+    "source": "/5-cara-cari-duit-semasa-belajar-di-universiti",
+    "destination": "/news/5-cara-cari-duit-semasa-belajar-di-universiti"
+  },
+  {
+    "source": "/alfa-university-college-registration-from-ministry-of-higher-education-kpt",
+    "destination": "/news/alfa-university-college-registration-from-ministry-of-higher-education-kpt"
+  },
+  {
+    "source": "/meeting-with-datuk-seri-dr-noraini-ahmad-minister-of-higher-education",
+    "destination": "/news/meeting-with-datuk-seri-dr-noraini-ahmad-minister-of-higher-education"
+  },
+  {
+    "source": "/hari-pelajar-bersama-sama-alfa-2021",
+    "destination": "/news/hari-pelajar-bersama-sama-alfa-2021"
+  }
+]

@@ -1,0 +1,458 @@
+{
+  "brand": {
+    "name": "ALFA University College",
+    "shortName": "AUC",
+    "tagline": "Inspire. Innovate. Impact",
+    "kptCode": "DKU047(B) / KP(JPS)5195/IPTS/775 (7)",
+    "primaryColor": "#DA291C",
+    "primaryDark": "#BD2217",
+    "established": "1999",
+    "logos": {
+      "dark": "/images/brand/alfa-logo-dark.png",
+      "light": "/images/brand/alfa-logo-light.png",
+      "mark": "/images/brand/alfa-mark.webp",
+      "theImpact": "/images/brand/the-impact.webp",
+      "edupreme": "/images/brand/edupreme.png"
+    }
+  },
+  "hero": {
+    "campusImage": "/images/campus/campus-entrance.jpg",
+    "buildingImage": "/images/campus/alfa-building.jpg",
+    "subangCampus": "/images/campus/alfa-subang-campus.webp",
+    "bachelorStudent": "/images/campus/alfa-bachelor-student.webp",
+    "pilcImage": "/images/campus/pilc-students.jpg",
+    "graduatingImage": "/images/campus/graduating-students.jpg",
+    "libraryImage": "/images/campus/library-study.jpg"
+  },
+  "about": {
+    "title": "About ALFA University College",
+    "paragraphs": [
+      "Malaysia’s ALFA University College, referred to as AUC, was established on June 3, 1999, named Alif Creative Academy (Alif Creative Academy). Its purpose is to provide a place for learning for Malaysian students who love art. Chairman is Dr. Shaharuddin Bin Mohd Satha. In December 2009, it was officially renamed to ALFA University College. The new school site is only 8 kilometers away from KLCC, the center of Kuala Lumpur. This is the famous university district in Kuala Lumpur.",
+      "ALFA University College is famous for its art majors and occupies a pivotal position in Malaysia. In 2015, ALFA University College obtained ISO international quality certification. The employment rate of ALFA University’s graduates is 95%. The art major ranks among the top five in Malaysia. It ranks second in the certification list of the Chinese Service Center for Scholarly Exchange of the Ministry of Education of China. All majors have passed MQA Certification from Malaysia Ministry of Higher Education which complies with Malaysia and international standards, ALFA University College is also one of Malaysia’s five-star universities.",
+      "The Vice-Chancellor of ALFA University College is Professor Dr. Nurliza Binti Musllim, appointed on 1st August. She holds a Bachelor’s degree in Mathematics and Economics, obtained in 1987, a Master’s degree from UPM in 1997, and a Doctorate in Education from the University of Houston in 2000. With over 35 years of experience in the education industry, she began her career as a teacher in 1989 and joined the university as a lecturer in 2002. Over the years, she has held various key roles, including Dean, Director of Quality, Deputy Vice-Chancellor, and Director of APEL. Additionally, she is active in community work, with her latest commitment being her involvement in PERKIM Kebangsaan.",
+      "ALFA University College has 5 colleges and 1 language center, with 68 full-time diploma, undergraduate, master’s and doctoral programs, respectively",
+      "Respect | Adaptability | Integrity | Service | Empathy",
+      "ALFA is leading leader as a knowledge provider.",
+      "ALFA provides a conducive educational affiliation with local and foreigner universities in shaping Amazing Learning for Advancement.",
+      "Our financial aid program makes ALFA affordable for every family through the community.",
+      "An education at ALFA has limitless possibilities. Our programmes are taught by esteemed faculty members.",
+      "Our campus system creates more opportunities for learning with peers and lectures from different backgrounds.",
+      "Top 5 Private University in Malaysia on Quality Education",
+      "Top 13 Overall University in Malaysia on Quality Education",
+      "ALFA, recognized as one of the leading colleges for Arts, attracts students from over 40 countries. It takes a step forward in education by embodying the vision of “LEADER FOR ALL”"
+    ],
+    "buildingImage": "/images/campus/alfa-building.jpg",
+    "subangCampus": "/images/campus/alfa-subang-campus.webp"
+  },
+  "leadership": {
+    "executives": [
+      {
+        "id": "chairman",
+        "name": "Prof. Dr. Shaharuddin Bin Mohd Satha",
+        "role": "Chairman",
+        "image": "/images/leadership/ALFA-University-College-Chairman.webp",
+        "message": [
+          "At ALFA University College, we are firmly committed to delivering quality higher education that complies with the Malaysian Qualifications Agency (MQA) Code of Practice for Programme Accreditation (COPPA) and supports the national higher education agenda set by the Ministry of Higher Education (MOHE). Our mission is to provide a holistic, outcome-based education that prepares graduates to contribute meaningfully to society, industry, and national development.",
+          "In accordance with the Malaysian Qualifications Framework (MQF) and COPPA requirements, ALFA University College offers a structured range of academic pathways encompassing Diploma, Bachelor’s Degree, Master’s, and Doctoral (PhD) programmes. All programmes are developed, implemented, monitored, and reviewed through robust internal quality assurance mechanisms to ensure alignment with clearly defined Programme Educational Objectives (PEOs), Programme Learning Outcomes (PLOs), and Course Learning Outcomes (CLOs).",
+          "Our academic programmes emphasise the balanced integration of knowledge, practical and research skills, critical thinking, communication, ethical values, digital competencies, and lifelong learning, in line with COPPA learning outcome domains. Teaching, learning, and assessment strategies are systematically aligned to ensure the achievement of intended learning outcomes, supported by qualified academic staff, appropriate facilities, and adequate learning resources.",
+          "The Diploma and Bachelor’s Degree programmes provide clear progression pathways and are designed to integrate theory with practice through industry-informed curriculum design, experiential learning, and real-world application. This ensures graduates are well prepared for employment and professional development. At the postgraduate level, our Master’s programmes offer both coursework and research pathways, while our Doctoral (PhD) programmes, in compliance with MQF Level 8, focus on advanced research, original contribution to knowledge, and the development of independent scholars and researchers.",
+          "In support of internationalisation and academic mobility, ALFA University College has established Memorandums of Understanding (MoUs) with 12 international universities, facilitating opportunities for academic collaboration, student mobility, joint research, and progression at Bachelor’s, Master’s, and Doctoral levels, subject to regulatory approval and academic standing.",
+          "Recognising the importance of skills-based education within Malaysia’s human capital development agenda, ALFA University College also offers Technical and Vocational Education and Training (TVET) programmes, including the Malaysian Skills Certificate (Sijil Kemahiran Malaysia – SKM). These programmes complement our academic offerings by providing industry-aligned competencies that enhance employability and workforce readiness.",
+          "To support postgraduate and doctoral education, ALFA University College ensures the availability of qualified supervisors, structured research governance, ethical review mechanisms, research facilities, and academic support systems, in line with COPPA standards. Continuous monitoring of student progress, supervisor development, and research quality forms an integral part of our academic governance framework.",
+          "Underpinned by a strong culture of Continuous Quality Improvement (CQI), ALFA University College systematically reviews its programmes, teaching and learning processes, assessment methods, and student support services. Feedback from students, alumni, industry partners, external examiners, and advisory panels is utilised to enhance programme quality and institutional effectiveness.",
+          "With this comprehensive, quality-assured academic framework, ALFA University College remains committed to accessible, relevant, and sustainable higher education. We strive to produce graduates and researchers who demonstrate intellectual excellence, ethical responsibility, leadership capability, and a commitment to lifelong learning and knowledge creation.",
+          "I look forward to welcoming you to ALFA University College, where academic integrity, quality assurance, and continuous improvement underpin our pursuit of excellence.",
+          "Prof. Dr. Shaharuddin Bin Mohd Satha"
+        ]
+      },
+      {
+        "id": "managing-director",
+        "name": "Dr. Fairuz Bin Kamarulzaman",
+        "role": "Managing Director",
+        "image": "/images/leadership/ALFA-University-College-Managing-Director.webp",
+        "message": [
+          "At ALFA University College, we are committed to providing students with a strong educational foundation to thrive in today’s highly competitive and evolving global environment. Our comprehensive range of academic pathways — from Malaysian Foundation, Diploma, Bachelor’s Degree, Master’s, to Doctoral programmes — is carefully designed to develop creativity, critical thinking, interpersonal skills, and industry-relevant competencies.",
+          "Our Diploma and Bachelor’s Degree programmes offer clear, practical pathways to employment. Graduates of ALFA University College are well prepared to meet industry expectations and begin meaningful, sustainable careers. To further enhance global exposure and academic progression, we have established Memorandums of Understanding (MoUs) with 12 international universities, providing opportunities for students to pursue Bachelor’s-level studies abroad.",
+          "In response to Malaysia’s national commitment to inclusivity and skills development, ALFA University College also offers Technical and Vocational Education and Training (TVET) programmes, including the Malaysian Skills Certificate (Sijil Kemahiran Malaysia – SKM). This nationally recognised qualification equips students with practical skills, hands-on training, and industry-approved credentials to succeed in the competitive job market.",
+          "We also provide a broad range of Postgraduate programmes, including Master’s and Doctoral degrees, designed for graduates and working professionals seeking to advance their expertise. These programmes focus on leadership development, research excellence, and professional competency, aligned with both industry needs and global standards. Students may choose either coursework-based or research-based postgraduate pathways.",
+          "With our diverse academic and professional offerings, ALFA University College is truly open to all. Beyond academic achievement, we are dedicated to nurturing leadership qualities, life skills, and personal growth that empower our students for long-term success.",
+          "We look forward to welcoming you to ALFA University College and supporting you as you become part of our growing ALFA Alumni Family.",
+          "Turn your ambitions into reality today."
+        ]
+      },
+      {
+        "id": "vice-chancellor",
+        "name": "Prof. Dr. Nurliza Binti Muslim",
+        "role": "Vice-Chancellor / Chief Executive Officer",
+        "image": "/images/leadership/ALFA-University-College-Vice-Chancellor.webp",
+        "message": [
+          "I would like to take this opportunity to express my sincere appreciation to each and every one of you for your dedication, commitment, and enthusiasm throughout the past year. It has truly been an honour and a privilege to serve as the Vice-Chancellor and Chief Executive Officer of ALFA University College, and to witness firsthand the remarkable progress we have achieved together.",
+          "I am proud to highlight several significant milestones that mark our continued growth and transformation. These include the granting of University College status in December 2021, the successful achievement of ISO 9001:2015 certification, and the establishment of the ALFA Graduate School — a major step forward in our expansion into postgraduate education. This important development strengthens our academic ecosystem, enabling us to offer Master’s and advanced programmes that empower graduates and working professionals to deepen their expertise, research capability, and leadership across various disciplines.",
+          "These accomplishments are a direct reflection of the tireless efforts, professionalism, and unwavering commitment of our academic and professional services staff. Your dedication has been instrumental in shaping ALFA University College into a respected institution recognised for quality education, innovation, and inclusivity.",
+          "Over the past year, we have also organised a wide range of engaging academic, cultural, and community-based initiatives, both on and off campus. These activities have brought together our students, staff, alumni, and partners, and have showcased the creativity, talent, and diversity that truly define the ALFA spirit. I encourage everyone to continue participating actively in our upcoming programmes as we strengthen our sense of community and shared purpose.",
+          "While we celebrate our achievements, we also acknowledge the challenges we have encountered — from navigating the post-pandemic learning environment to enhancing our digital and learning management systems. I deeply appreciate the resilience, adaptability, and cooperation demonstrated by the entire ALFA community in responding to these changes. Please be assured that the University remains committed to continuously improving our systems, processes, and infrastructure to ensure a supportive and effective environment for both teaching and learning.",
+          "I am also acutely aware of the ongoing cost-of-living challenges affecting many within our community. Your wellbeing remains a priority for the University. Should you require assistance or guidance, I encourage you to reach out to our Student Services Team, who stand ready to provide support and connect you with available resources.",
+          "In closing, I am continually inspired by the people who form the heart of ALFA University College — our students, staff, alumni, and partners. Together, we will continue to advance our mission of Education for All, foster a culture of lifelong learning, and uphold our vision of academic excellence across both undergraduate and postgraduate education.",
+          "Thank you for your continued commitment and contributions in making ALFA University College a truly exceptional place of learning, growth, and opportunity. I look forward to achieving even greater success together in the years ahead.",
+          "Prof. Dr. Nurliza Binti Muslim"
+        ]
+      }
+    ],
+    "board": [
+      {
+        "name": "Prof. Dr. Mohd Zambri Bin Jaafar",
+        "role": "Member, Board of Governors",
+        "image": "/images/leadership/Prof.-Dr.-Mohd-Zambri-Bin-Jaafar.webp"
+      },
+      {
+        "name": "Prof. Datuk Dr. Yahya Bin Ibrahim",
+        "role": "Member, Board of Governors",
+        "image": "/images/leadership/Prof.-Datuk-Dr.-Yahya-Bin-Ibrahim.webp"
+      }
+    ]
+  },
+  "partners": [
+    {
+      "name": "Universiti Kebangsaan Malaysia",
+      "logo": "/images/partners/Universiti-Kebangsaan-Malaysia.webp"
+    },
+    {
+      "name": "Griffith University",
+      "logo": "/images/partners/Griffith-University.webp"
+    },
+    {
+      "name": "Swinburn University Of Technology",
+      "logo": "/images/partners/Swinburn-University-Of-Technology.webp"
+    },
+    {
+      "name": "The University of Newcastle",
+      "logo": "/images/partners/The-University-of-Newcastle.webp"
+    },
+    {
+      "name": "University of Tasmania",
+      "logo": "/images/partners/University-of-Tasmania.webp"
+    },
+    {
+      "name": "Middlesex University",
+      "logo": "/images/partners/Middlesex-University.webp"
+    },
+    {
+      "name": "University College Birmingham",
+      "logo": "/images/partners/University-College-Birmingham.webp"
+    },
+    {
+      "name": "University of Gloucestershire",
+      "logo": "/images/partners/University-of-Gloucestershire.webp"
+    },
+    {
+      "name": "University of Hertfordshire",
+      "logo": "/images/partners/University-of-Hertfordshire.webp"
+    },
+    {
+      "name": "University of Portsmouth",
+      "logo": "/images/partners/University-of-Portsmouth.webp"
+    },
+    {
+      "name": "New Zealand Tertiary College",
+      "logo": "/images/partners/New-Zealand-Tertiary-College.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 1",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-1.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 1 768x432",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-1-768x432.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 2",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-2.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 2 768x431",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-2-768x431.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 3",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-3.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 3 768x432",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-3-768x432.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 4",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-4.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 5",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-5.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 6",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-6.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 6 768x432",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-6-768x432.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 7",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-7.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 7 768x432",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-7-768x432.webp"
+    },
+    {
+      "name": "ALFA Partner Accreditation 8",
+      "logo": "/images/partners/ALFA-Partner-Accreditation-8.webp"
+    }
+  ],
+  "lifeAtAlfa": {
+    "facilities": [
+      {
+        "name": "Design & Creative Studios",
+        "category": "Studios"
+      },
+      {
+        "name": "Computer & Cybersecurity Labs",
+        "category": "Technology"
+      },
+      {
+        "name": "Academic Library & Digital Hub",
+        "category": "Research"
+      },
+      {
+        "name": "Culinary & Hospitality Kitchens",
+        "category": "Hospitality"
+      },
+      {
+        "name": "Lecture Theatres & Classrooms",
+        "category": "Academics"
+      },
+      {
+        "name": "Student Lounge & Collaboration Zones",
+        "category": "Campus Life"
+      }
+    ],
+    "gallery": [
+      "/images/campus/Class-Rooms-1.webp",
+      "/images/campus/Computer-Labs-1.webp",
+      "/images/campus/Library-3.webp",
+      "/images/campus/Library-5.webp",
+      "/images/campus/Library-4.webp",
+      "/images/campus/Library-2.webp",
+      "/images/campus/Library-1.webp",
+      "/images/campus/Students-Lounge-1.webp",
+      "/images/campus/Students-Lounge-2.webp",
+      "/images/campus/Students-Lounge-3.webp",
+      "/images/campus/Students-Lounge-4.webp",
+      "/images/campus/Studios-1.webp"
+    ]
+  },
+  "pilc": {
+    "title": "Professional International Language Centre (PILC)",
+    "image": "/images/campus/pilc-students.jpg",
+    "paragraphs": [
+      "Professional International Language Centre",
+      "The Language Center of ALFA University College receives nearly 3,000 students from all over the world every year. Through the training of the PILC Language Center, they enter various universities in Malaysia. PILC also undertakes the PEP language preparatory course of Universiti Kebangsaan Malaysia (UKM). Students who pass the PEP language course can directly study in Universiti Kebangsaan Malaysia without submitting IELTS scores.",
+      "Set for English Placement Test"
+    ]
+  },
+  "admissions": {
+    "malaysian": [
+      "Admission for Malaysian Students",
+      "ADMISSION GUIDELINE & PROCEDURES",
+      "Payment by Banks /Online Internet Banking:",
+      "BENEFICIARY NAME: Alfa Education Group Sdn Bhd",
+      "BANK NAME: HONG LEONG BANK",
+      "BRANCH: SUBANG JAYA BRANCH, PETALING JAYA, SELANGOR, MALAYSIA.",
+      "Alfa University College has partnered with Flywire to streamline the international payment process. With Flywire, students can be assured that Alfa University College will receive their payments in full, and in a timely manner.",
+      "Flywire web portal: https://alfa.flywire.com",
+      "How to make an international bank transfer using Flywire",
+      "Please send us copy of your payment details to admission@alfa.edu.my",
+      "Fill up the application form and provide the following documents",
+      "Copy of result of SPM / SPMV / O-Level / equivalent (All Applicants)",
+      "Diploma / equivalent (Degree Applicants)",
+      "4 passport sized personal photos",
+      "Submit Application & Registration Fee",
+      "Kindly can make your payment at Payment Counter in finance office, online or use Flywire.",
+      "Please send us copy of your payment details to admission@alfa.edu.my",
+      "Your offer letter will be issued by ALFA University College upon receiving all the complete required documents, forms, and payments receipt."
+    ],
+    "international": [
+      "Admission for International Students",
+      "ADMISSION GUIDELINE & PROCEDURES",
+      "Payment by Banks /Online Internet Banking:",
+      "BENEFICIARY NAME: Alfa Education Group Sdn Bhd",
+      "BANK NAME: HONG LEONG BANK",
+      "BRANCH: SUBANG JAYA BRANCH, PETALING JAYA, SELANGOR, MALAYSIA.",
+      "Alfa University College has partnered with Flywire to streamline the international payment process. With Flywire, students can be assured that Alfa University College will receive their payments in full, and in a timely manner.",
+      "Flywire web portal: https://alfa.flywire.com",
+      "How to make an international bank transfer using Flywire",
+      "Please send us copy of your payment details to admission@alfa.edu.my",
+      "Fill up the application form and provide the following documents",
+      "Application Form : complete, sign and submit to ALFA University College",
+      "Health Declaration Form : complete, sign and submit to ALFA University College",
+      "A color scan copy of International passport (All pages including cover page)",
+      "Yellow card all pages (only for African applicants).",
+      "Online Verification (Only for China applicants).",
+      "2 Copies of photograph (passport size with white background)",
+      "Diploma : A Copy of O-level or equivalent certificate."
+    ],
+    "financial": [
+      "Financial Assistance for Malaysian Student.",
+      "Been offered a place at IPTA/ IPTS and Polytechnic by fulfilling entry requirements determined by the Ministry of",
+      "Qualifications Agency (MQA);",
+      "Does not exceed 45 years of age on the date of application;",
+      "Programme pursued must have registration approval from the Ministry of Education;",
+      "For IPTS students, programme pursued must have the Certificate of Accreditation from the MQA and still valid on the date of application;",
+      "For a student who has other qualifications, verification must be obtained from the department or agency as stated above;",
+      "Remaining period of study at time of the application should not be less than one (1) year;",
+      "Has no other sponsor(s); and",
+      "Open a savings account (Student Personal Account) with CIMB Bank.",
+      "Open SSPN Account at Maybank with RM20.",
+      "Pay RM5.00 to get a PIN number at Bank Simpanan Nasional (BSN). The PIN number is valid for only 3 months from the day you obtain from BSN.",
+      "Fill in PTPTN Application Form with complete supporting documents.",
+      "Photocopy of BSN PIN number (RM5.00)",
+      "Photocopy of student Identity Card",
+      "Photocopy of CIMB Account Statement",
+      "Photocopy of Account Slip or SSPN Card",
+      "Photocopy of SPM/ STPM/ Diploma result",
+      "Photocopy of parents/ guardian Identity Card",
+      "Photocopy of parents/ guardian pay slip/pension (if applicable)"
+    ],
+    "financialImages": {
+      "ptptn": "/images/financial/PTPTN-Loan.webp",
+      "bankRakyat": "/images/financial/Bank-Rakyat-Education-Loan.webp",
+      "epf": "/images/financial/EPF-Withdrawal.webp"
+    },
+    "payment": {
+      "beneficiary": "Alfa Education Group Sdn Bhd",
+      "accountNumber": "04500316520",
+      "bankName": "Hong Leong Bank",
+      "branch": "Subang Jaya Branch, Petaling Jaya, Selangor, Malaysia",
+      "swiftCode": "HLBBMYKL",
+      "billplzNote": "Online FPX / Card Gateway powered by Billplz is scheduled for Phase 2 Portal Activation."
+    }
+  },
+  "lifelongLearning": [
+    "Lifelong Learning Access Policy",
+    "ALFA University College (AUC) is dedicated to making learning a continuous journey accessible to everybody, regardless of age, background, or prior academic experience. Our Lifelong Learning Access Policy encourages flexible and inclusive educational pathways, allowing people to improve their knowledge, skills, and capacities throughout their life. We provide chances for personal and professional growth through a variety of programs. AUC believes in creating a culture of lifelong learning to help individuals meet the changing challenges of the global landscape.",
+    "AUC’s Teaching and Learning Policy",
+    "ALFA University College’s (AUC) Teaching and Learning Policy establishes the foundation for providing high-quality education, with a focus on student-centered learning and holistic development. The key features of the policy include:",
+    "Policy Statement: The policy is consistent with AUC’s aim to develop graduates who are confident, informed, and capable of contributing both nationally and globally. It focuses on student-centered learning to promote autonomy, accountability, and lifelong learning.",
+    "Teaching, Learning, and Supervision: Teaching includes developing new and inventive techniques to help students improve their knowledge and abilities, as well as ongoing development through research and best practices. Learning is concentrated on pupils acquiring and applying knowledge meaningfully. Supervision offers systematic supervision for students’ research and academic achievement.",
+    "Curriculum Design and Review: AUC takes a methodical approach to curriculum development, ensuring that academic programs align with stakeholder needs, Malaysian Qualifications Agency (MQA) standards, and discipline-specific trends. It includes current research and advances to better prepare students for future careers and global issues.",
+    "Comprehensive Learning Experience: AUC encourages a combination of academic and extracurricular activities, including the use of e-learning, lifelong learning, and ethical academic practices. To give students real-world experiences, a variety of learning venues are promoted, including community, international, and industry-based settings.",
+    "Assessment and Evaluation: Continuous assessment, formative and summative assessments, and external examiner reviews are critical components of academic excellence and student success.",
+    "Lifetime Learning and e-Learning: The strategy prioritizes lifetime learning by offering flexible educational pathways via e-learning platforms. This benefits adult learners and encourages ongoing skill growth.",
+    "Academic Integrity: This policy emphasizes the necessity of upholding high academic integrity standards, including the prevention of plagiarism, data fabrication, and falsification.",
+    "This policy reflects AUC’s dedication to fostering a nurturing educational environment that meets national aspirations while preparing students for global challenges."
+  ],
+  "career": [
+    "Jawatan Kosong – Pemasangan & Penyelenggaraan",
+    "Jawatan Kosong – Pemasangan & Penyelenggaraan HR Contact Info ALFA University College Human Resource department Address : 13, Persiaran Kewajipan, Usj 1, 47600 Subang Jaya, Selangor (Mon – Fri : 08.00-17.00) Send your CV to: norasfarizan@alfa.edu.my",
+    "Jawatan Kosong – Pengasuhan Dan Pendidikan Awal Kanak-Kanak",
+    "Jawatan Kosong – Pengasuhan Dan Pendidikan Awal Kanak-Kanak HR Contact Info ALFA University College Human Resource department Address : 13, Persiaran Kewajipan, Usj 1, 47600 Subang Jaya, Selangor (Mon – Fri : 08.00-17.00) Send your CV to: norasfarizan@alfa.edu.my",
+    "Operations Vacancies Responsibilities: To teach at diploma and degree level in areas allocated by the Head of School and reviewed from time to time by the Head of School. To carry out teaching materials and uphold quality teaching strategies, in line with personal objectives agreed in the Staff review process. To engage and participate […]",
+    "Junior Accounts Executive Responsibilities: To teach at diploma and degree level in areas allocated by the Head of School and reviewed from time to time by the Head of School. To carry out teaching materials and uphold quality teaching strategies, in line with personal objectives agreed in the Staff review process. To engage and […]",
+    "Lecturer in Management Responsibilities: To teach at diploma and degree level in areas allocated by the Head of School and reviewed from time to time by the Head of School. To carry out teaching materials and uphold quality teaching strategies, in line with personal objectives agreed in the Staff review process. To engage and […]",
+    "13, Persiaran Kewajipan, Usj 1, 47600 Subang Jaya, Selangor"
+  ],
+  "sdg": {
+    "overview": [
+      "Sustainable Development Goals (SDGs)",
+      "ALFA University College and the Sustainable Development Goals",
+      "At ALFA University College, we recognize our responsibility as an institution of higher learning to shape a sustainable and inclusive future. In alignment with the Sustainable Development Goals (SDGs), we are committed to integrating sustainability into our academic environment, operational practices, community initiatives, and institutional culture. Guided by our values of innovation, responsibility, and inclusivity, we work together to build a more sustainable, equitable, and thriving future for all. Together, we strive to inspire change, support sustainability, and shape a more equitable and resilient future.",
+      "Empowering Minds. Advancing Communities. Sustaining the Future.",
+      "For enquiry please contact to: ranking@alfa.edu.my"
+    ],
+    "goals": [
+      {
+        "slug": "goal-1-no-poverty",
+        "code": "SDG 1",
+        "color": "#E5243B",
+        "title": "Goal 1 No Poverty",
+        "paragraphs": [
+          "Sustainable Development Goals",
+          "EMPOWERING FINANCIALLY DISADVANTAGED STUDENTS THROUGH ACADEMIC MENTORSHIP, FINANCIAL ASSISTANCE, STUDENT WELFARE AND EDUCATIONAL SUPPORT",
+          "ADVANCING GLOBAL EDUCATIONAL EQUITY THROUGH SCHOLARSHIPS, FINANCIAL ASSISTANCE, AFFORDABLE ACCOMMODATION AND COMPREHENSIVE STUDENT SUPPORT",
+          "TRANSFORMING KNOWLEDGE INTO ECONOMIC OPPORTUNITIES THROUGH ENTREPRENEURSHIP EDUCATION, BUSINESS MENTORSHIP AND COMMUNITY RESOURCE SUPPORT",
+          "SUPPORTING LOCAL ENTREPRENEURS THROUGH STARTUP GRANTS, MICROFINANCING, SEED FUNDING AND SUSTAINABLE ENTERPRISE DEVELOPMENT",
+          "EMPOWERING COMMUNITIES THROUGH HEALTH EDUCATION, DIGITAL LITERACY, FINANCIAL INCLUSION AND ESSENTIAL SERVICES AWARENESS",
+          "ADVANCING EVIDENCE-BASED POLICY RESEARCH, STAKEHOLDER COLLABORATION AND COMMUNITY ADVOCACY TO ADDRESS POVERTY IN ALL ITS FORMS",
+          "PROMOTING EDUCATIONAL EQUITY THROUGH FOOD ASSISTANCE, AFFORDABLE HOUSING, TRANSPORTATION SUPPORT AND STUDENT WELFARE SERVICES",
+          "Supporting Student Success: Graduation and Completion Targets at Alfa University College",
+          "Initiatives to Support and Admit Students from Low-Income Backgrounds"
+        ]
+      },
+      {
+        "slug": "goal-4-quality-education",
+        "code": "SDG 4",
+        "color": "#C5192D",
+        "title": "Goal 4 Quality Education",
+        "paragraphs": [
+          "Sustainable Development Goals",
+          "CHAMPIONING EDUCATIONAL EQUALITY, DIVERSITY AND ACCESSIBILITY FOR ALL, REGARDLESS OF ETHNICITY, RELIGION, DISABILITY, IMMIGRATION STATUS OR GENDER",
+          "ADVANCING LIFELONG LEARNING THROUGH LEADERSHIP DEVELOPMENT, STRATEGIC MANAGEMENT, DIGITAL TRANSFORMATION AND PROFESSIONAL SKILLS TRAINING",
+          "PROMOTING LIFELONG LEARNING, COMMUNITY ENGAGEMENT AND INCLUSIVE EDUCATION THROUGH OPEN ACADEMIC EVENTS AND KNOWLEDGE-SHARING PROGRAMMES",
+          "EXPANDING ACCESS TO COMPUTERS, LIBRARIES, ONLINE COURSES, PUBLIC LECTURES AND LIFELONG LEARNING OPPORTUNITIES FOR ALL",
+          "EMPOWERING SCHOOLS, LOCAL COMMUNITIES AND UNDERSERVED POPULATIONS THROUGH TAILORED LECTURES, PRACTICAL DEMONSTRATIONS, EDUCATIONAL WORKSHOPS AND STUDENT VOLUNTEERING"
+        ]
+      },
+      {
+        "slug": "goal-5-gender-equality",
+        "code": "SDG 5",
+        "color": "#FF3A21",
+        "title": "Goal 5 Gender Equality",
+        "paragraphs": [
+          "Sustainable Development Goals",
+          "PROMOTING GENDER EQUALITY THROUGH PATERNITY LEAVE, SHARED CHILDCARE RESPONSIBILITIES, FLEXIBLE WORKING ARRANGEMENTS AND FAMILY-FRIENDLY UNIVERSITY POLICIES",
+          "SAFEGUARDING STUDENTS AND EMPLOYEES THROUGH CONFIDENTIAL REPORTING, FAIR INVESTIGATION, ANTI-RETALIATION MEASURES AND INSTITUTIONAL ACCOUNTABILITY",
+          "ADVANCING GENDER EQUALITY THROUGH SYSTEMATIC GRADUATION MONITORING, ACADEMIC MENTORSHIP, FINANCIAL ASSISTANCE AND INCLUSIVE STUDENT SUCCESS INITIATIVES",
+          "NURTURING ACADEMIC EXCELLENCE, LEADERSHIP AND PROFESSIONAL CONFIDENCE THROUGH STRUCTURED MENTORSHIP, CAREER GUIDANCE AND WOMEN’S EMPOWERMENT INITIATIVES",
+          "PROMOTING GENDER EQUALITY, WORK–LIFE BALANCE AND PROFESSIONAL EXCELLENCE THROUGH ACCESSIBLE CHILDCARE SERVICES AND FAMILY-FRIENDLY WORKPLACE INITIATIVES",
+          "SUPPORTING MOTHERHOOD, PROMOTING ACADEMIC CONTINUITY AND CREATING EQUAL OPPORTUNITIES FOR WOMEN THROUGH ACCESSIBLE CHILDCARE FACILITIES AND STUDENT SUPPORT INITIATIVES",
+          "PROMOTING GENDER EQUALITY THROUGH MATERNITY-FRIENDLY POLICIES, FLEXIBLE LEARNING, FAMILY SUPPORT AND INCLUSIVE EMPLOYMENT PRACTICES",
+          "PROMOTING HUMAN DIGNITY, EQUAL OPPORTUNITIES AND RESPECT THROUGH INCLUSIVE INSTITUTIONAL POLICIES AND GENDER EQUALITY INITIATIVES",
+          "BUILDING A RESPECTFUL, INCLUSIVE AND EMPOWERING UNIVERSITY COMMUNITY THROUGH EQUAL OPPORTUNITIES, GENDER AWARENESS AND INSTITUTIONAL ACCOUNTABILITY"
+        ]
+      },
+      {
+        "slug": "goal-17-partnerships-for-the-goals",
+        "code": "SDG 17",
+        "color": "#19486A",
+        "title": "Goal 17 Partnerships For The Goals",
+        "paragraphs": [
+          "Sustainable Development Goals",
+          "Goal 17 Partnerships For The Goals",
+          "STRENGTHENING SUSTAINABILITY KNOWLEDGE, AWARENESS AND PRACTICAL COMPETENCIES THROUGH STUDENT ASSESSMENT, ACADEMIC EVALUATION AND EVIDENCE-BASED EDUCATIONAL IMPROVEMENT",
+          "ADVANCING INCLUSION THROUGH ACCESSIBLE EDUCATION, FINANCIAL SUPPORT, EQUAL OPPORTUNITY AND COMMUNITY EMPOWERMENT",
+          "STRENGTHENING TECHNOLOGICAL EDUCATION, APPLIED RESEARCH, DIGITAL INNOVATION AND INDUSTRY COLLABORATION",
+          "EXPANDING EDUCATIONAL OPPORTUNITIES, EMPOWERING DISADVANTAGED COMMUNITIES AND CREATING PATHWAYS TO SUSTAINABLE LIVELIHOODS",
+          "ADVANCING SUSTAINABLE DEVELOPMENT THROUGH INTERNATIONAL COLLABORATION, CROSS-SECTORAL DIALOGUE, RESEARCH AND COMMUNITY PARTNERSHIPS",
+          "ADVANCING FOOD SECURITY THROUGH NUTRITIONAL SUPPORT, COMMUNITY ASSISTANCE AND SUSTAINABLE FOOD EDUCATION",
+          "PROMOTING ETHICAL GOVERNANCE, RESPECT FOR DIVERSITY, INSTITUTIONAL ACCOUNTABILITY AND PEACEFUL COMMUNITIES",
+          "ADVANCING TERRESTRIAL ENVIRONMENTAL PROTECTION THROUGH GREEN SPACES, COMMUNITY EDUCATION AND RESPONSIBLE LAND STEWARDSHIP"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "address": "13, Persiaran Kewajipan, USJ 1, 47600 Subang Jaya, Selangor, Malaysia",
+    "phone": "+603 5631 9208",
+    "emails": {
+      "general": "enquiry@alfa.edu.my",
+      "admissions": "admissions@alfa.edu.my",
+      "apel": "apel@alfa.edu.my"
+    },
+    "socials": {
+      "facebook": "https://www.facebook.com/ALFAUniversityCollege",
+      "instagram": "https://www.instagram.com/alfauniversitycollege/",
+      "tiktok": "https://www.tiktok.com/@alfauniversitycollege",
+      "youtube": "https://www.youtube.com/@ALFAUniversityCollege"
+    }
+  }
+}

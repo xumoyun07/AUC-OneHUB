@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "school-of-visual-communication",
+    "name": "School of Visual Communication",
+    "shortName": "Visual Communication",
+    "overview": [
+      "The School of Visual Communication at ALFA University College is one of the institution’s flagship schools, recognised for nurturing creative thinkers and industry-ready designers. With a strong foundation in art, design principles, and digital technologies, the school prepares students to communicate ideas effectively through visual media in today’s fast-evolving creative industries.",
+      "The programmes are designed to balance creativity with practical skills, covering areas such as graphic design, multimedia design, and creative multimedia. Students benefit from hands-on projects, industry-relevant software, and studio-based learning that reflects real-world professional practices.",
+      "Graduates from the School of Visual Communication are well equipped for careers in advertising, digital media, branding, animation, and creative entrepreneurship, contributing to ALFA University College’s strong graduate employability record.",
+      "Bachelor of Arts (Honours) in Creative Multimedia"
+    ],
+    "image": "/images/schools/visual-communication.jpg",
+    "programmeCount": 8
+  },
+  {
+    "slug": "school-of-business-management-technology-accounting",
+    "name": "School of Business, Management, Technology & Accounting",
+    "shortName": "Business, Management, Technology & Accounting",
+    "overview": [
+      "The School of Business, Management, Technology & Accounting offers a comprehensive range of programmes designed to develop future business leaders, technologists, and professionals. The school integrates business knowledge with digital skills, strategic thinking, and ethical leadership.",
+      "Students gain exposure to areas such as business administration, accounting, information technology, e-business, human resource management, law enforcement, and cybersecurity. Flexible study options, including Work-Based Learning (WBL) and ODL, cater to diverse learner needs.",
+      "Graduates are well prepared for careers in business, finance, IT, management, enforcement agencies, and entrepreneurship, supported by ALFA University College’s strong industry relevance and employability outcomes.",
+      "Diploma in Retail Management (Work Based Learning)"
+    ],
+    "image": "/images/generated/school-business.jpg",
+    "programmeCount": 26
+  },
+  {
+    "slug": "school-of-information-technology",
+    "name": "School of Information Technology",
+    "shortName": "Information Technology",
+    "overview": [
+      "The School of Information Technology nurtures innovative and analytical professionals in computing and digital systems. The school emphasises software development, cybersecurity, data analytics, and computational problem solving.",
+      "Programmes are structured to provide strong foundations in computer science theory, systems architecture, and practical project work, allowing students to develop both analytical and technical expertise.",
+      "Graduates are prepared for careers in software engineering firms, technology enterprises, cybersecurity and data industries, and related digital sectors, or to progress toward industry certifications and postgraduate pathways.",
+      "Doctor Of Philosophy (PhD) in Information Technology"
+    ],
+    "image": "/images/generated/school-information-technology.jpg",
+    "programmeCount": 7
+  },
+  {
+    "slug": "school-of-built-environment",
+    "name": "School of Built Environment",
+    "shortName": "Built Environment",
+    "overview": [
+      "The School of Built Environment nurtures creative and technical professionals in architecture and interior design. The school emphasises sustainable design, spatial planning, technical competence, and creative problem solving.",
+      "Programmes are structured to provide strong foundations in design theory, architectural technology, and practical studio work, allowing students to develop both conceptual and technical expertise.",
+      "Graduates are prepared for careers in architectural practices, interior design firms, construction industries, and related built environment sectors, or to progress toward professional accreditation pathways.",
+      "13, Persiaran Kewajipan, Usj 1, 47600 Subang Jaya, Selangor"
+    ],
+    "image": "/images/schools/built-environment.webp",
+    "programmeCount": 3
+  },
+  {
+    "slug": "school-of-healthcare",
+    "name": "Faculty of Health Science",
+    "shortName": "Health Science",
+    "overview": [
+      "The School of Healthcare is committed to producing skilled healthcare professionals who support the efficiency and sustainability of healthcare systems. The school focuses on management, compliance, ethics, and operational excellence within healthcare environments.",
+      "Programmes in Healthcare Management and Pharmacy provide students with industry-relevant knowledge, combining academic learning with practical exposure to healthcare operations and pharmaceutical practices.",
+      "Graduates are prepared to work in hospitals, clinics, pharmacies, healthcare organisations, and related sectors, contributing to quality healthcare delivery and administration.",
+      "13, Persiaran Kewajipan, Usj 1, 47600 Subang Jaya, Selangor"
+    ],
+    "image": "/images/generated/school-health-science.jpg",
+    "programmeCount": 2
+  },
+  {
+    "slug": "school-of-hospitality-tourism-management",
+    "name": "School of Hospitality & Tourism Management",
+    "shortName": "Hospitality & Tourism Management",
+    "overview": [
+      "The School of Hospitality & Tourism Management prepares students for dynamic careers in one of the world’s fastest-growing industries. The school focuses on service excellence, operational skills, and professional management practices across hospitality, tourism, events, and culinary arts.",
+      "With industry-aligned programmes and Work-Based Learning (WBL) options, students gain hands-on experience in hotels, tourism organisations, event companies, and related sectors. The curriculum integrates real-world exposure with strong academic grounding.",
+      "Graduates are highly sought after in hospitality, tourism operations, event management, culinary services, and specialised sectors such as Hajj and Umrah tourism.",
+      "Diploma Pelancongan Haji dan Umrah (Work Based Learning)"
+    ],
+    "image": "/images/schools/hospitality.webp",
+    "programmeCount": 10
+  },
+  {
+    "slug": "school-of-education-language-general-studies",
+    "name": "School of Education, Language & General Studies",
+    "shortName": "Education, Language & General Studies",
+    "overview": [
+      "The School of Education, Language & General Studies is dedicated to developing competent educators and language professionals who can make a meaningful impact in diverse learning environments. The school places strong emphasis on child development, pedagogy, communication skills, and professional ethics.",
+      "Programmes such as Early Childhood Education and Teaching English as a Second Language (TESL) are designed to meet both national and international education standards, with options for flexible learning through Open and Distance Learning (ODL). Students gain both theoretical knowledge and practical exposure to real classroom settings.",
+      "Graduates are prepared for careers in education, training, childcare centres, and language institutions, playing a vital role in shaping future generations locally and globally.",
+      "Diploma in Teaching of English As a Second Language (TESL)"
+    ],
+    "image": "/images/schools/education.jpg",
+    "programmeCount": 7
+  },
+  {
+    "slug": "school-of-engineering",
+    "name": "School of Engineering",
+    "shortName": "Engineering",
+    "overview": [
+      "The School of Engineering at ALFA University College offers a focused and rigorous engineering education designed to meet industry and technological demands. The school emphasises problem-solving, innovation, and practical engineering applications.",
+      "The Bachelor of Engineering in Mechanical Engineering equips students with strong technical foundations, analytical skills, and hands-on training in mechanical systems, manufacturing processes, and engineering design.",
+      "Graduates are prepared to pursue careers in engineering, manufacturing, maintenance, and related technical fields, or to continue with advanced studies in engineering disciplines.",
+      "Master of Philosophy in Engineering (By Research)"
+    ],
+    "image": "/images/schools/engineering.webp",
+    "programmeCount": 1
+  }
+]

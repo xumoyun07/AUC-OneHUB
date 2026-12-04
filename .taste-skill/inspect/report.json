@@ -1,0 +1,2132 @@
+{
+ "url": "http://localhost:4173",
+ "at": "2026-12-03T10:46:53.100Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.59,
+    0.89,
+    0.88,
+    0.82,
+    0.63,
+    0.78,
+    0.79
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5552,
+     "screens": 6.2,
+     "words": 1122,
+     "img": 31,
+     "video": 0,
+     "canvas": 0,
+     "svg": 39,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 16,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "campus-entrance.jpg",
+      "visual-communication.jpg",
+      "business.jpg",
+      "information-technology.webp",
+      "built-environment.webp",
+      "health-science.jpg",
+      "hospitality.webp",
+      "education.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Creative Rigour, Academic Excellence.",
+     "words": 4,
+     "chars": 37,
+     "lines": 2,
+     "size": 60,
+     "vw": 4.2,
+     "font": "Newsreader",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.06,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.49,
+     "top": 196,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Creative Rigour, Academic Excellence.",
+     "words": 4,
+     "lines": 2,
+     "size": 60,
+     "font": "Newsreader"
+    },
+    "headings": [
+     {
+      "text": "Creative Rigour, Academic Excellence.",
+      "words": 4,
+      "chars": 37,
+      "lines": 2,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.49,
+      "top": 196,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "1999",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 677,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "64",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 677,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "8",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 677,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 677,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Eight Specialised Schools",
+      "words": 3,
+      "chars": 25,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 893,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pathways Across Qualification Levels",
+      "words": 4,
+      "chars": 36,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 1929,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Quality Assurance & Global Access",
+      "words": 5,
+      "chars": 33,
+      "lines": 2,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 2567,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Subang Jaya Campus & Studios",
+      "words": 5,
+      "chars": 28,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.49,
+      "top": 3110,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Global & Local University Partners",
+      "words": 5,
+      "chars": 34,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 3532,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "UN Sustainable Development Goals",
+      "words": 4,
+      "chars": 32,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 3913,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Campus News & Events",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 4226,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ready to Begin at ALFA?",
+      "words": 5,
+      "chars": 23,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 4852,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Public Sans",
+       "share": 0.97,
+       "mono": false
+      },
+      {
+       "family": "Newsreader",
+       "share": 0.03,
+       "mono": false
+      },
+      {
+       "family": "ui-monospace",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      13,
+      14,
+      16,
+      18,
+      30,
+      36,
+      60
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Public Sans",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 9.2
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 60,
+      "vw": 4.2,
+      "font": "Newsreader",
+      "text": "Creative Rigour, Academic Excellence."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "ui-monospace"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.06,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f6f5f4",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.1,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f6f5f4",
+       "top": 112,
+       "hsl": {
+        "h": 30,
+        "s": 0.1,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#fdfcfc",
+       "top": 829,
+       "hsl": {
+        "h": 0,
+        "s": 0.2,
+        "l": 0.99
+       }
+      },
+      {
+       "color": "#eceae7",
+       "top": 1865,
+       "hsl": {
+        "h": 36,
+        "s": 0.12,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#181716",
+       "top": 5047,
+       "hsl": {
+        "h": 30,
+        "s": 0.04,
+        "l": 0.09
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#484643",
+       "share": 0.62
+      },
+      {
+       "color": "#181716",
+       "share": 0.21
+      },
+      {
+       "color": "#a81b11",
+       "share": 0.06
+      },
+      {
+       "color": "#c2beb8",
+       "share": 0.04
+      },
+      {
+       "color": "#f5f4f2",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#fdfcfc",
+      "hsl": {
+       "h": 0,
+       "s": 0.2,
+       "l": 0.99
+      },
+      "fg": "#181716"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 6,
+     "radius": "pill",
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Search ⌘K",
+      "Contact",
+      "Apply Now",
+      "Find Course",
+      "Explore Programmes"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 39,
+     "boxRadius": 12,
+     "squareMedia": 0,
+     "roundedMedia": 16,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1015
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2090
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 4032
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 4322
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.13
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "newsreader",
+     "public sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 5552,
+    "margins": {
+     "left": 104,
+     "right": 114
+    },
+    "sections": [
+     {
+      "sel": "main.flex-1",
+      "tag": "main",
+      "top": 112,
+      "height": 4935,
+      "words": 1197,
+      "media": 16,
+      "middle": 0,
+      "heading": {
+       "text": "Creative Rigour, Academic Excellence.",
+       "size": 60,
+       "tag": "h1"
+      },
+      "left": 104,
+      "right": 104,
+      "textLeft": 104,
+      "textRight": 124,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-[var(--bg-ink-section)].text-[var(--text-on-ink)]",
+      "tag": "footer",
+      "top": 5047,
+      "height": 505,
+      "words": 81,
+      "media": 0,
+      "middle": 101,
+      "heading": {
+       "text": "Academics",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 104,
+      "right": 116,
+      "textLeft": 104,
+      "textRight": 116,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Creative Rigour, Academic Excellence.",
+      "size": 60,
+      "top": 196,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 104,
+      "n": 16
+     },
+     {
+      "x": 124,
+      "n": 10
+     },
+     {
+      "x": 746,
+      "n": 8
+     },
+     {
+      "x": 436,
+      "n": 5
+     },
+     {
+      "x": 1060,
+      "n": 5
+     },
+     {
+      "x": 144,
+      "n": 2
+     },
+     {
+      "x": 540,
+      "n": 2
+     },
+     {
+      "x": 655,
+      "n": 2
+     },
+     {
+      "x": 956,
+      "n": 2
+     },
+     {
+      "x": 1015,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 54,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.08,
+    "voidBox": {
+     "x": 540,
+     "y": 780,
+     "w": 900,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.76,
+    0.9,
+    0.86,
+    0.59,
+    0.98,
+    0.72,
+    0.9,
+    0.94
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 7476,
+     "screens": 7.3,
+     "words": 1108,
+     "img": 31,
+     "video": 0,
+     "canvas": 0,
+     "svg": 39,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 16,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "campus-entrance.jpg",
+      "visual-communication.jpg",
+      "business.jpg",
+      "information-technology.webp",
+      "built-environment.webp",
+      "health-science.jpg",
+      "hospitality.webp",
+      "education.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Creative Rigour, Academic Excellence.",
+     "words": 4,
+     "chars": 37,
+     "lines": 2,
+     "size": 44,
+     "vw": 5.7,
+     "font": "Newsreader",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.06,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.53,
+     "top": 160,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Creative Rigour, Academic Excellence.",
+     "words": 4,
+     "lines": 2,
+     "size": 44,
+     "font": "Newsreader"
+    },
+    "headings": [
+     {
+      "text": "Creative Rigour, Academic Excellence.",
+      "words": 4,
+      "chars": 37,
+      "lines": 2,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 160,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "1999",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 722,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "64",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 722,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "8",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 722,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.18,
+      "top": 722,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Eight Specialised Schools",
+      "words": 3,
+      "chars": 25,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.76,
+      "top": 946,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pathways Across Qualification Levels",
+      "words": 4,
+      "chars": 36,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 2854,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Quality Assurance & Global Access",
+      "words": 5,
+      "chars": 33,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3677,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Subang Jaya Campus & Studios",
+      "words": 5,
+      "chars": 28,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.69,
+      "top": 4365,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Global & Local University Partners",
+      "words": 5,
+      "chars": 34,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.67,
+      "top": 5101,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "UN Sustainable Development Goals",
+      "words": 4,
+      "chars": 32,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.58,
+      "top": 5465,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Campus News & Events",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.68,
+      "top": 5972,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ready to Begin at ALFA?",
+      "words": 5,
+      "chars": 23,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 6491,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Public Sans",
+       "share": 0.97,
+       "mono": false
+      },
+      {
+       "family": "Newsreader",
+       "share": 0.03,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      16,
+      18,
+      30,
+      36,
+      44
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Public Sans",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 9.2
+     },
+     "measureChars": 24,
+     "max": {
+      "size": 44,
+      "vw": 5.7,
+      "font": "Newsreader",
+      "text": "Creative Rigour, Academic Excellence."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.06,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f6f5f4",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.1,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f6f5f4",
+       "top": 112,
+       "hsl": {
+        "h": 30,
+        "s": 0.1,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#fdfcfc",
+       "top": 906,
+       "hsl": {
+        "h": 0,
+        "s": 0.2,
+        "l": 0.99
+       }
+      },
+      {
+       "color": "#eceae7",
+       "top": 2814,
+       "hsl": {
+        "h": 36,
+        "s": 0.12,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#181716",
+       "top": 6757,
+       "hsl": {
+        "h": 30,
+        "s": 0.04,
+        "l": 0.09
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#484643",
+       "share": 0.63
+      },
+      {
+       "color": "#181716",
+       "share": 0.2
+      },
+      {
+       "color": "#a81b11",
+       "share": 0.06
+      },
+      {
+       "color": "#c2beb8",
+       "share": 0.04
+      },
+      {
+       "color": "#f5f4f2",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#fdfcfc",
+      "hsl": {
+       "h": 0,
+       "s": 0.2,
+       "l": 0.99
+      },
+      "fg": "#181716"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "EN",
+      "Menu",
+      "Find Course",
+      "Explore Programmes",
+      "Apply for 2026 Intake"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 28,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 16,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1068
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3081
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 5626
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 6092
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "newsreader",
+     "public sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 7476,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "main.flex-1",
+      "tag": "main",
+      "top": 112,
+      "height": 6645,
+      "words": 1197,
+      "media": 16,
+      "middle": 0,
+      "heading": {
+       "text": "Creative Rigour, Academic Excellence.",
+       "size": 44,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-[var(--bg-ink-section)].text-[var(--text-on-ink)]",
+      "tag": "footer",
+      "top": 6757,
+      "height": 719,
+      "words": 81,
+      "media": 0,
+      "middle": 14,
+      "heading": {
+       "text": "Academics",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 24,
+      "right": 27,
+      "textLeft": 24,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Creative Rigour, Academic Excellence.",
+      "size": 44,
+      "top": 160,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 44,
+      "n": 17
+     },
+     {
+      "x": 24,
+      "n": 16
+     },
+     {
+      "x": 410,
+      "n": 15
+     },
+     {
+      "x": 64,
+      "n": 2
+     },
+     {
+      "x": 289,
+      "n": 2
+     },
+     {
+      "x": 535,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 54,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.72,
+    0.73,
+    0.61,
+    1,
+    0.83,
+    0.81,
+    1,
+    0.63,
+    0.84,
+    0.91,
+    0.9
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8583,
+     "screens": 10.2,
+     "words": 617,
+     "img": 31,
+     "video": 0,
+     "canvas": 0,
+     "svg": 39,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "campus-entrance.jpg",
+      "alfa-subang-campus.webp",
+      "alfa-bachelor-student.webp",
+      "library-study.jpg",
+      "graduating-students.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Creative Rigour, Academic Excellence.",
+     "words": 4,
+     "chars": 37,
+     "lines": 2,
+     "size": 36,
+     "vw": 9.2,
+     "font": "Newsreader",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.06,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 80,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Creative Rigour, Academic Excellence.",
+     "words": 4,
+     "lines": 2,
+     "size": 36,
+     "font": "Newsreader"
+    },
+    "headings": [
+     {
+      "text": "Creative Rigour, Academic Excellence.",
+      "words": 4,
+      "chars": 37,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 80,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "1999",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 898,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "64",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 898,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "8",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 1000,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Public Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 1000,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Eight Specialised Schools",
+      "words": 3,
+      "chars": 25,
+      "lines": 1,
+      "size": 29.6,
+      "vw": 7.6,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1202,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pathways Across Qualification Levels",
+      "words": 4,
+      "chars": 36,
+      "lines": 2,
+      "size": 29.6,
+      "vw": 7.6,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2400,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Quality Assurance & Global Access",
+      "words": 5,
+      "chars": 33,
+      "lines": 2,
+      "size": 29.6,
+      "vw": 7.6,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3799,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Subang Jaya Campus & Studios",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4893,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Global & Local University Partners",
+      "words": 5,
+      "chars": 34,
+      "lines": 2,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5448,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "UN Sustainable Development Goals",
+      "words": 4,
+      "chars": 32,
+      "lines": 2,
+      "size": 29.6,
+      "vw": 7.6,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6086,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Campus News & Events",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 29.6,
+      "vw": 7.6,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6618,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ready to Begin at ALFA?",
+      "words": 5,
+      "chars": 23,
+      "lines": 1,
+      "size": 29.6,
+      "vw": 7.6,
+      "font": "Newsreader",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 7186,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Public Sans",
+       "share": 0.94,
+       "mono": false
+      },
+      {
+       "family": "Newsreader",
+       "share": 0.06,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      16,
+      18,
+      24,
+      28,
+      30,
+      36
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Public Sans",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.6
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 36,
+      "vw": 9.2,
+      "font": "Newsreader",
+      "text": "Creative Rigour, Academic Excellence."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.1,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f6f5f4",
+     "bodyBgHsl": {
+      "h": 30,
+      "s": 0.1,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f6f5f4",
+       "top": 60,
+       "hsl": {
+        "h": 30,
+        "s": 0.1,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#fdfcfc",
+       "top": 560,
+       "hsl": {
+        "h": 0,
+        "s": 0.2,
+        "l": 0.99
+       }
+      },
+      {
+       "color": "#eceae7",
+       "top": 2360,
+       "hsl": {
+        "h": 36,
+        "s": 0.12,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#181716",
+       "top": 7462,
+       "hsl": {
+        "h": 30,
+        "s": 0.04,
+        "l": 0.09
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#181716",
+       "share": 0.38
+      },
+      {
+       "color": "#484643",
+       "share": 0.33
+      },
+      {
+       "color": "#a81b11",
+       "share": 0.09
+      },
+      {
+       "color": "#c2beb8",
+       "share": 0.07
+      },
+      {
+       "color": "#f5f4f2",
+       "share": 0.06
+      }
+     ],
+     "button": {
+      "bg": "#fdfcfc",
+      "hsl": {
+       "h": 0,
+       "s": 0.2,
+       "l": 0.99
+      },
+      "fg": "#181716"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "EN",
+      "Menu",
+      "Find Course",
+      "Explore Programmes",
+      "Apply for 2026 Intake"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 29,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 6292
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.22
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 60,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "newsreader",
+     "public sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8583,
+    "margins": {
+     "left": 16,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "main.flex-1",
+      "tag": "main",
+      "top": 60,
+      "height": 7402,
+      "words": 579,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Creative Rigour, Academic Excellence.",
+       "size": 36,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-[var(--bg-ink-section)].text-[var(--text-on-ink)]",
+      "tag": "footer",
+      "top": 7462,
+      "height": 1120,
+      "words": 81,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Academics",
+       "size": 14,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Creative Rigour, Academic Excellence.",
+      "size": 36,
+      "top": 80,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 16
+     },
+     {
+      "x": 36,
+      "n": 14
+     },
+     {
+      "x": 138,
+      "n": 11
+     },
+     {
+      "x": 222,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 43,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "4 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 0 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "z:\\AUC Platform\\website v3\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

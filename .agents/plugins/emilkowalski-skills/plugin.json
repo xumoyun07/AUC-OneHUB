@@ -1,0 +1,20 @@
+{
+  "name": "emilkowalski-skills",
+  "displayName": "Emil Kowalski Design Engineering (ALFA Adapted)",
+  "description": "Design engineering craft, sub-300ms web motion, GPU performance, mobile-native web ergonomics, and adversarial break-ui testing adapted for ALFA University College v3.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Emil Kowalski",
+    "url": "https://emilkowal.ski/"
+  },
+  "homepage": "https://aiforui.dev/skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emilkowalski/skills"
+  },
+  "suggestedPrompts": [
+    "Audit ALFA's interactive motion and transitions with review-animations and animation-performance",
+    "Verify mobile-native ergonomics across MobileNavDrawer, MobileBottomBar, SearchCommandModal, and ApplyNowView",
+    "Stress-test ProgrammesFinderView, ProgrammeDetailView, and FormsAndLegalViews with break-ui worst-case EN/BM data"
+  ]
+}
