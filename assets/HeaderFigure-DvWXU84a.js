@@ -1,0 +1,1 @@
+import{c as e,u as t}from"./index-10Y4GvvM.js";var n=t();function r({desktop:t,mobile:r,className:i=``}){return(0,n.jsx)(`div`,{className:`absolute right-0 top-0 hidden md:block `+i,"aria-hidden":`true`,children:(0,n.jsx)(`div`,{className:`w-20 lg:w-24`,children:(0,n.jsx)(e,{desktop:t,mobile:r,intensity:.55,className:`w-full`})})})}export{r as t};
